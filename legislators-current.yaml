@@ -28506,7 +28506,7 @@
     phone: 202-225-2211
   - type: rep
     start: '2025-01-03'
-    end: '2027-01-03'
+    end: '2026-11-30'
     state: OK
     district: 1
     party: Republican
@@ -28514,6 +28514,14 @@
     address: 171 Cannon House Office Building Washington DC 20515-3601
     office: 171 Cannon House Office Building
     phone: 202-225-2211
+  - type: sen
+    start: '2026-11-30'
+    end: '2027-01-03'
+    how: special-election
+    state: OK
+    class: 2
+    party: Republican
+    state_rank: junior
 - id:
     bioguide: M001206
     fec:
@@ -41094,35 +41102,6 @@
     address: 1318 Longworth House Office Building Washington DC 20515-4318
     office: 1318 Longworth House Office Building
     phone: 202-225-3816
-- id:
-    bioguide: A000383
-    lis: S440
-    govtrack: 457040
-    wikipedia: Alan S. Armstrong
-    wikidata: Q138781196
-    ballotpedia: Alan Armstrong
-    votesmart: 237497
-  name:
-    first: Alan
-    last: Armstrong
-    official_full: Alan Armstrong
-  bio:
-    gender: M
-    birthday: '1962-07-11'
-  terms:
-  - type: sen
-    start: '2026-03-24'
-    end: '2027-01-03'
-    how: appointment
-    state: OK
-    class: 2
-    party: Republican
-    state_rank: junior
-    url: https://www.armstrong.senate.gov
-    address: 330 Hart Senate Office Building Washington DC 20510
-    office: 330 Hart Senate Office Building
-    phone: 202-224-4721
-    fax: 202-228-0380
 - id:
     bioguide: F000485
     fec:
