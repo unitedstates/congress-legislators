@@ -1330,7 +1330,7 @@
     state_rank: junior
     party: Republican
     url: https://www.risch.senate.gov
-    contact_form: https://www.risch.senate.gov/public/index.cfm?p=Email
+    contact_form: https://www.risch.senate.gov/contact/
     address: 483 Russell Senate Office Building Washington DC 20510
     office: 483 Russell Senate Office Building
     phone: 202-224-2752
@@ -13920,6 +13920,7 @@
     office: 112 Hart Senate Office Building
     phone: 202-224-3841
     fax: 202-228-0026
+    contact_form: https://www.schiff.senate.gov/contact/
 - id:
     bioguide: S000148
     thomas: '01036'
@@ -20248,7 +20249,7 @@
     party: Democrat
     url: https://www.warren.senate.gov
     rss_url: http://www.warren.senate.gov/rss/?p=hot_topic
-    contact_form: https://www.warren.senate.gov/?p=email_senator
+    contact_form: https://www.warren.senate.gov/contact/
     address: 311 Hart Senate Office Building Washington DC 20510
     office: 311 Hart Senate Office Building
     phone: 202-224-4543
@@ -22925,6 +22926,7 @@
     address: 302 Hart Senate Office Building Washington DC 20510
     office: 302 Hart Senate Office Building
     phone: 202-224-4521
+    contact_form: https://www.gallego.senate.gov/connect/
 - id:
     bioguide: D000623
     fec:
@@ -25556,7 +25558,7 @@
     class: 3
     state_rank: junior
     party: Republican
-    url: https://www.kennedy.senate.gov/public
+    url: https://www.kennedy.senate.gov
     contact_form: https://www.kennedy.senate.gov/public/email-me
     address: 437 Russell Senate Office Building Washington DC 20510
     office: 437 Russell Senate Office Building
@@ -26278,6 +26280,7 @@
     address: 513 Hart Senate Office Building Washington DC 20510
     office: 513 Hart Senate Office Building
     phone: 202-224-2441
+    contact_form: https://www.bluntrochester.senate.gov/contact/
 - id:
     bioguide: D000628
     govtrack: 412691
@@ -26723,6 +26726,7 @@
     address: 303 Hart Senate Office Building Washington DC 20510
     office: 303 Hart Senate Office Building
     phone: 202-224-4814
+    contact_form: https://www.banks.senate.gov/contact/
 - id:
     bioguide: M001198
     lis: S411
@@ -28170,6 +28174,7 @@
     address: 502 Hart Senate Office Building Washington DC 20510
     office: 502 Hart Senate Office Building
     phone: 202-224-5251
+    contact_form: https://www.curtis.senate.gov/contact/
 - id:
     bioguide: S001203
     lis: S394
@@ -28522,6 +28527,10 @@
     class: 2
     party: Republican
     state_rank: junior
+    url: https://www.hern.senate.gov
+    address: 142 Hart Senate Office Building Washington DC 20510
+    office: 142 Hart Senate Office Building
+    phone: 202-224-4721
 - id:
     bioguide: M001206
     fec:
@@ -29876,6 +29885,7 @@
     address: 291 Russell Senate Office Building Washington DC 20510
     office: 291 Russell Senate Office Building
     phone: 202-224-4822
+    contact_form: https://www.slotkin.senate.gov/contact/
 - id:
     bioguide: S001215
     fec:
@@ -30451,6 +30461,7 @@
     address: 520 Hart Senate Office Building Washington DC 20510
     office: 520 Hart Senate Office Building
     phone: 202-224-4744
+    contact_form: https://www.kim.senate.gov/contact/
 - id:
     bioguide: L000590
     fec:
@@ -38922,8 +38933,8 @@
     class: 1
     state_rank: junior
     party: Democrat
-    url: https://www.alsobrooks.senate.gov
-    contact_form: https://alsobrooks.senate.gov/
+    url: https://alsobrooks.senate.gov
+    contact_form: https://www.alsobrooks.senate.gov/contact/
     address: 374 Russell Senate Office Building Washington DC 20510
     office: 374 Russell Senate Office Building
     phone: 202-224-4524
@@ -38959,6 +38970,7 @@
     address: 124 Russell Senate Office Building Washington DC 20510
     office: 124 Russell Senate Office Building
     phone: 202-224-2644
+    contact_form: https://www.sheehy.senate.gov/contact/
 - id:
     bioguide: M001242
     lis: S434
@@ -38990,6 +39002,7 @@
     address: 284 Russell Senate Office Building Washington DC 20510
     office: 284 Russell Senate Office Building
     phone: 202-224-2315
+    contact_form: https://www.moreno.senate.gov/contact/
 - id:
     bioguide: M001243
     lis: S433
@@ -39016,8 +39029,8 @@
     class: 1
     state_rank: junior
     party: Republican
-    url: https://www.mccormick.senate.gov
-    contact_form: https://mccormick.senate.gov/
+    url: https://mccormick.senate.gov
+    contact_form: https://www.mccormick.senate.gov/contact/
     address: 702 Hart Senate Office Building Washington DC 20510
     office: 702 Hart Senate Office Building
     phone: 202-224-6324
@@ -40846,6 +40859,7 @@
     address: 509 Hart Senate Office Building Washington DC 20510
     office: 509 Hart Senate Office Building
     phone: 202-224-3954
+    contact_form: https://www.justice.senate.gov/contact/
 - id:
     bioguide: H001104
     lis: S438
@@ -40878,6 +40892,7 @@
     address: 304 Russell Senate Office Building Washington DC 20510
     office: 304 Russell Senate Office Building
     phone: 202-224-3353
+    contact_form: https://www.husted.senate.gov/contact/
 - id:
     bioguide: M001244
     lis: S439
@@ -40923,6 +40938,7 @@
     address: 387 Russell Senate Office Building Washington DC 20510
     office: 387 Russell Senate Office Building
     phone: 202-224-3041
+    contact_form: https://www.moody.senate.gov/contact-us/
 - id:
     bioguide: P000622
     fec:
@@ -41244,6 +41260,7 @@
   name:
     first: Aisha
     last: Wahab
+    official_full: Aisha Wahab
   bio:
     gender: F
     birthday: '1987-01-11'
@@ -41269,6 +41286,7 @@
   name:
     first: Mark
     last: Tedford
+    official_full: Kevin Hern
   bio:
     gender: M
     birthday: '1969-06-26'
@@ -41279,3 +41297,6 @@
     state: OK
     district: 1
     party: Republican
+    address: 171 Cannon House Office Building Washington DC 20515-3601
+    office: 171 Cannon House Office Building
+    phone: 202-225-2211
