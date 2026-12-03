@@ -6044,46 +6044,93 @@ JCSE:
   title: Cochairman
   bioguide: W000437
   chamber: senate
+- name: Joe Wilson
+  party: majority
+  rank: 1
+  title: Co-Chairman
+  bioguide: W000795
+  chamber: house
 - name: John Boozman
   party: majority
   rank: 2
   bioguide: B001236
   chamber: senate
+- name: Robert B. Aderholt
+  party: majority
+  rank: 2
+  bioguide: A000055
+  chamber: house
 - name: Thom Tillis
   party: majority
   rank: 3
   bioguide: T000476
   chamber: senate
+- name: Richard Hudson
+  party: majority
+  rank: 3
+  bioguide: H001067
+  chamber: house
 - name: Mike Rounds
   party: majority
   rank: 4
   bioguide: R000605
   chamber: senate
+- name: Gregory F. Murphy
+  party: majority
+  rank: 4
+  bioguide: M001210
+  chamber: house
 - name: Katie Boyd Britt
   party: majority
   rank: 5
   bioguide: B001319
   chamber: senate
+- name: Jake Ellzey
+  party: majority
+  rank: 5
+  bioguide: E000071
+  chamber: house
 - name: Sheldon Whitehouse
   party: minority
   rank: 1
   bioguide: W000802
   chamber: senate
+- name: Steve Cohen
+  party: minority
+  rank: 1
+  title: Ranking Member
+  bioguide: C001068
+  chamber: house
 - name: Jeanne Shaheen
   party: minority
   rank: 2
   bioguide: S001181
   chamber: senate
+- name: Emanuel Cleaver
+  party: minority
+  rank: 2
+  bioguide: C001061
+  chamber: house
 - name: John Fetterman
   party: minority
   rank: 3
   bioguide: F000479
   chamber: senate
+- name: Marc A. Veasey
+  party: minority
+  rank: 3
+  bioguide: V000131
+  chamber: house
 - name: Ruben Gallego
   party: minority
   rank: 4
   bioguide: G000574
   chamber: senate
+- name: Lloyd Doggett
+  party: minority
+  rank: 4
+  bioguide: D000399
+  chamber: house
 HSII:
 - name: Bruce Westerman
   party: majority
