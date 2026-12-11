@@ -517,6 +517,7 @@ The `ballotpedia` field has been created using code from James Michael DuPont, u
 
 * Karl Nicholas made a set of [Java classes](https://github.com/knicholas/congress-legislators) to easily filter the data.
 * TheWalkers maintain [congress-turk](https://github.com/TheWalkers/congress-turk) to do bulk collection of district office data using Amazon Mechanical Turk.
+* [museado/congress-legislators](https://huggingface.co/datasets/museado/congress-legislators) is an occasional snapshot of this data as a single DuckDB or SQLite file (people, terms, name aliases and Congress numbers), with JSON Lines per table. It is used to link names in historical newspapers to members.
 
 
 ## Who's Using This Data
