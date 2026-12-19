@@ -9,7 +9,8 @@
 # Data Files Updated:
 #   committee-membership-current.yaml:
 #     All entries are overwritten except for house members of joint committees
-#     which have to be manually entered since there is no source of this data
+#     that are not in the Clerk's MemberData.xml (e.g. JCSE), which have to be
+#     manually entered since there is no source of this data
 #   committees-current.yaml:
 #     Fro House committees, updates name, address, and phone
 #     For Senate committees, updates name and url
@@ -57,10 +58,13 @@ def run():
   # Scrape clerk.house.gov...
   def scrape_house():
     # clear out all of the existing House members of committees (i.e. all House committee membership
-    # and the House part of Joint committee membership)
+    # and the House part of Joint committee membership). Only clear the House part of joint committees
+    # the Clerk covers (those with a house_committee_id): the House members of the others, such as
+    # the Commission on Security and Cooperation in Europe (JCSE), are maintained by hand.
+    clerk_joint_committees = { cx["thomas_id"] for cx in house_ref.values() if cx["type"] == "joint" }
     for committee, members in committee_membership.items():
       for m in list(members): # must clone before editing list
-        if committee[0] == "H" or m.get("chamber") == "house":
+        if committee[0] == "H" or (m.get("chamber") == "house" and committee in clerk_joint_committees):
           members.remove(m)
 
     r = download("http://clerk.house.gov/xml/lists/MemberData.xml", "clerk_xml", force)
