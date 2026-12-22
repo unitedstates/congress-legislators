@@ -304,28 +304,6 @@
     fax: 855-235-5024
     phone: 405-300-6890
 - id:
-    bioguide: B000825
-    govtrack: 456805
-  offices:
-  - id: B000825-castle_rock
-    address: 900 Castleton Rd.
-    suite: Suite 112
-    city: Castle Rock
-    state: CO
-    zip: '80109'
-    latitude: 39.4092707
-    longitude: -104.8709821
-    phone: 720-639-9165
-  - id: B000825-eaton
-    address: 271 South Elm Ave.
-    suite: Suite 1A
-    city: Eaton
-    state: CO
-    zip: '80615'
-    latitude: 40.520859
-    longitude: -104.7133806
-    phone: 970-702-2136
-- id:
     bioguide: B001230
     govtrack: 400013
     thomas: '01558'
@@ -4672,19 +4650,6 @@
     longitude: -73.9753099
     hours: Every 1st, 3rd, and 5th Wednesday, 12-4pm
     phone: 973-814-4076
-- id:
-    bioguide: G000585
-    govtrack: 412739
-  offices:
-  - id: G000585-los_angeles
-    address: 350 S. Bixel St.
-    suite: '#120'
-    city: Los Angeles
-    state: CA
-    zip: '90017'
-    latitude: 34.0569399
-    longitude: -118.2618953
-    phone: 213-481-1425
 - id:
     bioguide: G000586
     govtrack: 412774
