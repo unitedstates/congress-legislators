@@ -1,7 +1,7 @@
 # Updates the data files according to the results of
 # a general election using a spreadsheet of election
-# results and prepares for a new Congress. This script
-# does the following:
+# results and the House Clerk's usual unofficial-___-member-elect-data.xml
+# file. This script does the following:
 #
 # * Adds end dates to all current leadership roles since
 #   leadership resets in both chambers each Congress.
@@ -9,11 +9,9 @@
 #   Rico's resident commissioner in off-years, forward
 #   unchanged.
 # * Creates new legislator entries for new people in
-#   the election results spreadsheet. The next available
+#   the election results data. The next available
 #   GovTrack ID is assigned to each new legislator.
-# * Creates new terms for each election winner in the
-#   election results spreadsheet (incumbents and new
-#   legislators).
+# * Creates new terms for each election winner.
 # * Clears the committee-membership-current.yaml file
 #   since all House and Senate committees reset at the
 #   start of a new Congress.
@@ -32,15 +30,16 @@
 # * Run this script.
 # * Make other changes manually for special elections.
 # * Run wikidata_update.py to fill in some other fields.
-# * Run `NOW=2023-01-03 test/validate.py` to check for errors.
+# * Run `NOW=2027-01-03 test/validate.py` to check for errors.
 
 import traceback
 from types import SimpleNamespace as SN
 
 import collections, csv, re
+import xml.etree.ElementTree as ET
 from utils import load_data, save_data
 
-ELECTION_YEAR = 2024
+ELECTION_YEAR = 2026
 
 def run():
 	# Compute helper constants.
@@ -84,6 +83,7 @@ def run():
 		# Get state and district from race code. An empty
 		# district means a senate race.
 		state, district = re.match(r"^([A-Z]{2})(\d*)$", row["Race"]).groups()
+		if state == "AQ": state = "AS" # House Clerk code for American Samoa
 
 		if row['Bioguide ID'] in bioguide_id_map:
 			# Use the Bioguide ID to get the legislator who won, which might be
@@ -98,24 +98,24 @@ def run():
 			p = collections.OrderedDict([
 				("id", collections.OrderedDict([
 					("bioguide", row['Bioguide ID'] if row['Bioguide ID'] != "(not assigned)" else None),
-					("fec", [row['FEC.gov ID']]),
+					("fec", [row['FEC.gov ID']] if row.get('FEC.gov ID') else None),
 					("govtrack", max_govtrack_id.value),
 					#("opensecrets", None), # don't know yet
 					#("votesmart", int(row['votesmart'])), # not doing this anymore
-					("wikipedia", row['Wikipedia URL'].replace("https://en.wikipedia.org/wiki/", "").replace("_", " ")),
+					("wikipedia", row.get('Wikipedia URL', '').replace("https://en.wikipedia.org/wiki/", "").replace("_", " ")),
 					#("wikidata", row['Wikidata ID']), # will convert from wikipedia
 					#("ballotpedia", row['Ballotpedia Page Name']),
 				])),
 				("name", collections.OrderedDict([
 					("first", row['First Name']),
-					("middle", row['Middle Name']),
+					("middle", row.get('Middle Name')),
 					("last", row['Last Name']),
-					("suffix", row['Suffix']),
-					("official_full", row['Name']), # best guess
+					("suffix", row.get('Suffix')),
+					("official_full", row.get('Name', row['First Name'] + ' ' + row['Last Name'])), # best guess
 				])),
 				("bio", collections.OrderedDict([
 				 	("gender", row['Gender (M/F)']),
-				 	("birthday", row['Birthday (YYYY-MM-DD)']),
+				 	("birthday", row.get('Birthday (YYYY-MM-DD)')),
 				])),
 				("terms", []),
 			])
@@ -175,9 +175,33 @@ def run():
 				if k in p['terms'][-2] and not term.get(k):
 					term[k] = p['terms'][-2][k]
 
+	# Official unofficial House data.
+	dom = ET.parse('unofficial-120-member-elect-data.xml')
+	for member1 in dom.findall(".//member"):
+		member = member1.find("member-info")
+		try:
+			process_row({
+				"Race": member1.find("statedistrict").text,
+				"Bioguide ID": member.find("bioguideID").text,
+				"First Name": member.find("firstname").text,
+				"Middle Name": member.find("middlename").text,
+				"Last Name": member.find("lastname").text,
+				"Suffix": member.find("suffix").text,
+				"Name": member.find("official-name").text,
+				"Gender (M/F)": "M" if member.find("courtesy").text == "Mr." else "F",
+				"Party (D/R/I)": member.find("party").text,
+				"Caucus": member.find("caucus").text if member.find("caucus").text != member.find("party").text else None,
+			})
+		except:
+			print(member)
+			traceback.print_exc()
+			print()
+
+        # Probably just senators.
 	election_results = csv.DictReader(open("archive/election_results_{year}.csv".format(year=ELECTION_YEAR)))
 	for row in election_results:
-		if row['Race'] == "": return # end of spreadsheet
+		row["Race"] = row["State"]
+		if row['First Name'] == "": return # end of spreadsheet
 		try:
 			process_row(row)
 		except:
