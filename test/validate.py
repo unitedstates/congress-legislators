@@ -173,7 +173,7 @@ def check_id_types(legislator, seen_ids, is_legislator, context):
       # Check ID syntax.
       if key == "fec":
         for v in value:
-          if not re.match(r"([HS]\d[A-Z]{2}|P\d00)\d{5}$", v):
+          if not v or not re.match(r"([HS]\d[A-Z]{2}|P\d00)\d{5}$", v):
             error(context, rtyaml.dump({ key: v }).strip() + " has invalid format.")
 
       # Check that the ID isn't duplicated across legislators.
@@ -301,7 +301,7 @@ def check_term(term, prev_term, context, current=None, current_mocs=None):
 
   # Check state, district, class, state_rank.
   if term.get("state") not in utils.states:
-    error(context, "Term has invalid state.")
+    error(context, f"Term has invalid state ({term.get("state")}).")
   if term.get("type") == "rep":
     if not isinstance(term.get("district"), int):
       error(context, "Term has invalid district.")
@@ -460,7 +460,7 @@ def check_date(d, context):
 def check_id_uniqueness(seen_ids):
   for (id_type, id_value), occurrences in seen_ids.items():
     if len(occurrences) > 1:
-      error("", "%s %s is duplicated: %s" % (id_type, id_value,
+      error("", "%s %s is duplicated: %s" % (id_type, repr(id_value),
         " ".join(legislator['id'].get('bioguide', str(legislator['id']['govtrack'])) for legislator in occurrences)))
 
 def check_district_offices():

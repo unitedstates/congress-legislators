@@ -65,29 +65,6 @@
     latitude: 41.7008714
     longitude: -71.15463729999999
 - id:
-    bioguide: A000369
-    govtrack: 412500
-    thomas: '02090'
-  offices:
-  - id: A000369-reno
-    address: 5310 Kietzke Ln.
-    suite: Suite 103
-    city: Reno
-    state: NV
-    zip: '89511'
-    latitude: 39.4715058
-    longitude: -119.791273
-    fax: 775-686-5711
-    phone: 775-686-5760
-  - id: A000369-elko
-    address: Elko, NV 89801
-    city: Elko
-    state: NV
-    zip: '89801'
-    latitude: 40.8324211
-    longitude: -115.7631232
-    phone: 775-777-7705
-- id:
     bioguide: A000370
     govtrack: 412607
     thomas: '02201'
@@ -160,30 +137,6 @@
     longitude: -82.08416969999999
     fax: 706-228-1954
     phone: 706-228-1980
-- id:
-    bioguide: A000375
-    govtrack: 412726
-  offices:
-  - id: A000375-abilene
-    address: 500 Chestnut St.
-    suite: Suite 819
-    city: Abilene
-    state: TX
-    zip: '79602'
-    latitude: 32.4443053
-    longitude: -99.73461449999999
-    fax: 325-675-5038
-    phone: 325-675-9779
-  - id: A000375-lubbock
-    address: 1312 Texas Ave.
-    suite: Suite 219
-    city: Lubbock
-    state: TX
-    zip: '79401'
-    latitude: 33.5830588
-    longitude: -101.8456125
-    fax: 806-767-9168
-    phone: 806-763-1611
 - id:
     bioguide: A000379
     govtrack: 456909
@@ -534,42 +487,6 @@
     longitude: -82.6702026
     phone: 727-232-2921
 - id:
-    bioguide: B001260
-    govtrack: 412196
-    thomas: '01840'
-  offices:
-  - id: B001260-brandon
-    address: 510 Vonderburg Drive
-    suite: Suite 303
-    city: Brandon
-    state: FL
-    zip: '33511'
-    latitude: 27.930656
-    longitude: -82.2892269
-    hours: By appointment only
-    fax: 771-200-5798
-    phone: 813-657-1013
-  - id: B001260-bradenton
-    address: 8433 Enterprise Circle
-    suite: Suite 210
-    city: Bradenton
-    state: FL
-    zip: '34202'
-    latitude: 27.3876393
-    longitude: -82.43503079999999
-    fax: 771-200-5798
-    phone: 941-951-6643
-  - id: B001260-longboat_key
-    address: 5370 Gulf of Mexico Drive
-    suite: Suite 210
-    city: Longboat Key
-    state: FL
-    zip: '34228'
-    latitude: 27.4111492
-    longitude: -82.6563195
-    hours: By appointment only
-    phone: 941-951-6643
-- id:
     bioguide: B001261
     govtrack: 412251
     thomas: '01881'
@@ -763,33 +680,6 @@
     longitude: -84.4193689
     phone: 859-219-1366
 - id:
-    bioguide: B001285
-    govtrack: 412516
-    thomas: '02106'
-  offices:
-  - id: B001285-oxnard
-    address: 201 East Fourth St.
-    suite: Suite 209B
-    city: Oxnard
-    state: CA
-    zip: '93030'
-    latitude: 34.1993342
-    longitude: -119.1783991
-    fax: 805-379-1799
-    hours: Call to make an appointment
-    phone: 805-379-1779
-  - id: B001285-thousand_oaks
-    address: 223 E. Thousand Oaks Blvd.
-    suite: Suite 220
-    city: Thousand Oaks
-    state: CA
-    zip: '91360'
-    latitude: 34.1794905
-    longitude: -118.8726791
-    fax: 805-379-1799
-    hours: Monday-Friday 8:00am-5:00pm PT
-    phone: 805-379-1779
-- id:
     bioguide: B001287
     govtrack: 412512
     thomas: '02102'
@@ -960,28 +850,6 @@
     fax: 267-639-9944
     phone: 215-982-1156
 - id:
-    bioguide: B001298
-    govtrack: 412713
-  offices:
-  - id: B001298-omaha
-    address: 13906 Gold Circle
-    suite: Suite 101
-    city: Omaha
-    state: NE
-    zip: '68144'
-    latitude: 41.23509809999999
-    longitude: -96.1296555
-    fax: 402-763-4947
-    phone: 402-938-0300
-  - id: B001298-wahoo
-    address: 543 Linden Street
-    city: Wahoo
-    state: NE
-    zip: '68066'
-    latitude: 41.210636
-    longitude: -96.6189117
-    phone: 402-607-0077
-- id:
     bioguide: B001299
     govtrack: 412702
   offices:
@@ -1066,19 +934,6 @@
     latitude: 46.28105559999999
     longitude: -87.4409718
     phone: 906-273-2227
-- id:
-    bioguide: B001302
-    govtrack: 412683
-  offices:
-  - id: B001302-mesa
-    address: 2509 S. Power Rd.
-    suite: Suite 204
-    city: Mesa
-    state: AZ
-    zip: '85209'
-    latitude: 33.3712904
-    longitude: -111.6870648
-    phone: 480-699-8239
 - id:
     bioguide: B001303
     govtrack: 412689
@@ -1603,63 +1458,6 @@
     fax: 208-664-0889
     phone: 208-664-5490
 - id:
-    bioguide: C001035
-    govtrack: 300025
-    thomas: '01541'
-  offices:
-  - id: C001035-augusta
-    address: 68 Sewall St.
-    suite: Room 507
-    city: Augusta
-    state: ME
-    zip: '04330'
-    latitude: 44.310824
-    longitude: -69.783697
-    phone: 207-622-8414
-  - id: C001035-bangor
-    address: 202 Harlow St.
-    suite: Room 20100
-    city: Bangor
-    state: ME
-    zip: '04401'
-    latitude: 44.8046399
-    longitude: -68.7737891
-    phone: 207-945-0417
-  - id: C001035-biddeford
-    address: 160 Main St.
-    city: Biddeford
-    state: ME
-    zip: '04005'
-    latitude: 43.493177
-    longitude: -70.4548329
-    phone: 207-283-1101
-  - id: C001035-caribou
-    address: 25 Sweden St.
-    suite: Suite A
-    city: Caribou
-    state: ME
-    zip: '04736'
-    latitude: 46.860458
-    longitude: -68.013198
-    phone: 207-493-7873
-  - id: C001035-lewiston
-    address: 55 Lisbon St.
-    city: Lewiston
-    state: ME
-    zip: '04240'
-    latitude: 44.097439
-    longitude: -70.217972
-    phone: 207-784-6969
-  - id: C001035-portland
-    address: One Canal Plaza
-    suite: Suite 802
-    city: Portland
-    state: ME
-    zip: '04101'
-    latitude: 43.6566885
-    longitude: -70.2551294
-    phone: 207-618-5560
-- id:
     bioguide: C001039
     govtrack: 456806
   offices:
@@ -1780,82 +1578,6 @@
     longitude: -157.8604483
     hours: M-F 8:30am-430pm
     phone: 808-650-6688
-- id:
-    bioguide: C001056
-    govtrack: 300027
-    thomas: '01692'
-  offices:
-  - id: C001056-austin
-    address: 221 W. Sixth St.
-    suite: Suite 1350
-    building: Chase Tower
-    city: Austin
-    state: TX
-    zip: '78701'
-    latitude: 30.2681008
-    longitude: -97.7448471
-    fax: 512-469-6020
-    phone: 512-469-6034
-  - id: C001056-dallas
-    address: 5001 Spring Valley Rd.
-    suite: Suite 1125 E
-    city: Dallas
-    state: TX
-    zip: '75244'
-    latitude: 32.9400414
-    longitude: -96.82359749999999
-    fax: 972-239-2110
-    phone: 972-239-1310
-  - id: C001056-lubbock
-    address: 1500 Broadway
-    suite: Suite 1230
-    building: Wells Fargo Center
-    city: Lubbock
-    state: TX
-    zip: '79401'
-    latitude: 33.5849492
-    longitude: -101.8519083
-    fax: 806-472-7536
-    phone: 806-472-7533
-  - id: C001056-san_antonio
-    address: 600 Navarro
-    suite: Suite 210
-    city: San Antonio
-    state: TX
-    zip: '78205'
-    latitude: 29.4267857
-    longitude: -98.48957639999999
-    fax: 210-224-8569
-    phone: 210-224-7485
-  - id: C001056-tyler
-    address: 100 E. Ferguson St.
-    suite: Suite 1004
-    building: Regions Bank Building
-    city: Tyler
-    state: TX
-    zip: '75702'
-    latitude: 32.3522862
-    longitude: -95.30028709999999
-    fax: 903-593-0920
-    phone: 903-593-0902
-  - id: C001056-houston
-    address: 5300 Memorial Drive
-    suite: Suite 710
-    city: Houston
-    state: TX
-    zip: '77007'
-    latitude: 29.7620424
-    longitude: -95.41594959999999
-    phone: 713-572-3337
-  - id: C001056-harlingen
-    address: 6770 W. Expressway 83
-    suite: Suite 302
-    city: Harlingen
-    state: TX
-    zip: '78552'
-    latitude: 26.1883908
-    longitude: -97.75747199999999
-    phone: 956-423-0162
 - id:
     bioguide: C001059
     govtrack: 400618
@@ -1982,23 +1704,6 @@
     fax: 718-287-1223
     phone: 718-287-1142
 - id:
-    bioguide: C001068
-    govtrack: 412236
-    thomas: '01878'
-  offices:
-  - id: C001068-memphis
-    address: 167 N. Main St.
-    suite: Suite 369
-    building: The Odell Horton Federal Building
-    city: Memphis
-    state: TN
-    zip: '38103'
-    latitude: 35.1497482
-    longitude: -90.0517538
-    fax: 901-544-4329
-    hours: Monday-Friday 8am-5pm CT
-    phone: 901-544-4131
-- id:
     bioguide: C001069
     govtrack: 412193
     thomas: '01836'
@@ -2039,80 +1744,6 @@
     fax: 317-283-6567
     hours: M-F 9-5:30pm
     phone: 317-283-6516
-- id:
-    bioguide: C001075
-    govtrack: 412269
-    thomas: '01925'
-  offices:
-  - id: C001075-lafayette
-    address: 101 La Rue France
-    suite: Suite 505
-    city: Lafayette
-    state: LA
-    zip: '70508'
-    latitude: 30.1948666
-    longitude: -92.014654
-    fax: 337-261-1490
-    phone: 337-261-1400
-  - id: C001075-metairie
-    address: 3421 N. Causeway Blvd.
-    suite: Suite 204
-    city: Metairie
-    state: LA
-    zip: '70002'
-    latitude: 30.0112259
-    longitude: -90.15417479999999
-    fax: 504-838-0133
-    phone: 504-838-0130
-  - id: C001075-monroe
-    address: 1651 Louisville Ave.
-    suite: Suite 123
-    city: Monroe
-    state: LA
-    zip: '70201'
-    latitude: 32.5175209
-    longitude: -92.1087384
-    fax: 318-324-2197
-    phone: 318-324-2111
-  - id: C001075-lake_charles
-    address: 611 Broad St.
-    suite: Suite 117
-    city: Lake Charles
-    state: LA
-    zip: '70601'
-    latitude: 30.229045
-    longitude: -93.2123484
-    phone: 337-602-7253
-  - id: C001075-baton_rouge
-    address: 450 Laurel St.
-    suite: Suite 1400
-    city: Baton Rouge
-    state: LA
-    zip: '70801'
-    latitude: 30.4501241
-    longitude: -91.18650319999999
-    fax: 225-383-3768
-    phone: 225-929-7711
-  - id: C001075-shreveport
-    address: 401 Market St
-    suite: Suite 1018
-    city: Shreveport
-    state: LA
-    zip: '71101'
-    latitude: 32.5150962
-    longitude: -93.7481974
-    fax: 318-798-8473
-    phone: 318-798-3215
-  - id: C001075-alexandria
-    address: 1611 Arnold Drive
-    suite: Suite 112
-    city: Alexandria
-    state: LA
-    zip: '71303'
-    latitude: 31.32399229999999
-    longitude: -92.5347281
-    fax: 318-448-5175
-    phone: 318-448-7176
 - id:
     bioguide: C001080
     govtrack: 412379
@@ -2401,31 +2032,6 @@
     longitude: -71.07139219999999
     phone: 617-354-0292
 - id:
-    bioguide: C001103
-    govtrack: 412622
-    thomas: '02236'
-  offices:
-  - id: C001103-savannah
-    address: 6602 Abercorn St.
-    suite: Suite 105B
-    city: Savannah
-    state: GA
-    zip: '31405'
-    latitude: 32.017594
-    longitude: -81.11040299999999
-    fax: 912-352-0105
-    phone: 912-352-0101
-  - id: C001103-brunswick
-    address: 777 Gloucester Street
-    suite: Suite 410
-    city: Brunswick
-    state: GA
-    zip: '31520'
-    latitude: 31.15005
-    longitude: -81.49307019999999
-    fax: 912-265-9013
-    phone: 912-265-9010
-- id:
     bioguide: C001108
     govtrack: 412676
   offices:
@@ -2656,41 +2262,6 @@
     fax: 540-857-2675
     phone: 540-546-0876
 - id:
-    bioguide: C001119
-    govtrack: 412789
-  offices:
-  - id: C001119-eagan
-    address: 1915 Plaza Dr.
-    suite: Suite 202
-    city: Eagan
-    state: MN
-    zip: '55122'
-    latitude: 44.7869612
-    longitude: -93.2034681
-    phone: 651-846-2120
-- id:
-    bioguide: C001120
-    govtrack: 412820
-  offices:
-  - id: C001120-kingwood
-    address: 1849 Kingwood Dr.
-    suite: '#100'
-    city: Kingwood
-    state: TX
-    zip: '77339'
-    latitude: 30.0515975
-    longitude: -95.2288471
-    phone: 713-860-1330
-  - id: C001120-the_woodlands
-    address: 2829 Technology Forest
-    suite: '#280'
-    city: The Woodlands
-    state: TX
-    zip: '77381'
-    latitude: 30.1766047
-    longitude: -95.48130379999999
-    phone: 281-640-7720
-- id:
     bioguide: C001121
     govtrack: 412762
   offices:
@@ -2760,44 +2331,6 @@
     latitude: 30.1909973
     longitude: -90.933357
 - id:
-    bioguide: C001126
-    govtrack: 456864
-  offices:
-  - id: C001126-columbus
-    address: 140 E Town St.
-    suite: Suite 1200
-    city: Columbus
-    state: OH
-    zip: '43215'
-    latitude: 39.9597032
-    longitude: -82.99609939999999
-    phone: 614-927-6902
-- id:
-    bioguide: C001129
-    govtrack: 456895
-  offices:
-  - id: C001129-monroe
-    address: 100 Court St.
-    city: Monroe
-    state: GA
-    zip: '30655'
-    latitude: 33.7942056
-    longitude: -83.71268649999999
-    phone: 770-207-1776
-- id:
-    bioguide: C001130
-    govtrack: 456944
-  offices:
-  - id: C001130-dallas
-    address: 1825 Market Center Blvd.
-    suite: Suite 440
-    city: Dallas
-    state: TX
-    zip: '75207'
-    latitude: 32.7946857
-    longitude: -96.8241716
-    phone: 214-922-8885
-- id:
     bioguide: C001131
     govtrack: 456945
   offices:
@@ -2832,80 +2365,6 @@
     longitude: -112.4691189
     hours: By appointment only
     phone: 928-286-5338
-- id:
-    bioguide: C001133
-    govtrack: 456880
-  offices:
-  - id: C001133-sierra_vista
-    address: 2600 E. Wilcox Dr.
-    suite: Room H-106
-    city: Sierra Vista
-    state: AZ
-    zip: '85635'
-    latitude: 31.5515309
-    longitude: -110.2714933
-    hours: By appointment only
-    phone: 520-459-3115
-  - id: C001133-tucson
-    address: 1636 N Swan Road
-    suite: Suite 200
-    city: Tucson
-    state: AZ
-    zip: '85712'
-    latitude: 32.2427748
-    longitude: -110.892015
-    phone: 520-881-3588
-- id:
-    bioguide: D000032
-    govtrack: 456808
-  offices:
-  - id: D000032-cape_coral
-    address: 1039 SE 9th Ave
-    suite: Suite 308
-    city: Cape Coral
-    state: FL
-    zip: '33990'
-    latitude: 26.6321022
-    longitude: -81.9561044
-    phone: 239-599-6033
-  - id: D000032-naples
-    address: 3299 Tamiami Trail East
-    suite: Suite 105
-    city: Naples
-    state: FL
-    zip: '34112'
-    latitude: 26.1275648
-    longitude: -81.7654845
-    phone: 239-252-6225
-- id:
-    bioguide: D000096
-    govtrack: 400093
-    thomas: '01477'
-  offices:
-  - id: D000096-chicago
-    address: 2815 W. Fifth Avenue
-    city: Chicago
-    state: IL
-    zip: '60612'
-    latitude: 41.8807264
-    longitude: -87.6969201
-    fax: 844-274-0426
-    phone: 773-533-7520
-- id:
-    bioguide: D000197
-    govtrack: 400101
-    thomas: '01479'
-  offices:
-  - id: D000197-denver
-    address: 600 Grant Street
-    suite: Suite 850
-    city: Denver
-    state: CO
-    zip: '80203'
-    latitude: 39.7260625
-    longitude: -104.9831985
-    fax: 303-844-4996
-    phone: 303-844-4988
 - id:
     bioguide: D000216
     govtrack: 400103
@@ -2951,20 +2410,6 @@
     longitude: -77.94742613044136
     phone: 252-999-7600
 - id:
-    bioguide: D000399
-    govtrack: 400111
-    thomas: '00303'
-  offices:
-  - id: D000399-austin
-    address: 300 East 8th St
-    suite: 7th Floor
-    city: Austin
-    state: TX
-    zip: '78701'
-    latitude: 30.2693858
-    longitude: -97.73903920000001
-    phone: 512-916-5921
-- id:
     bioguide: D000530
     govtrack: 456936
   offices:
@@ -2998,139 +2443,6 @@
     hours: Tuesday/Thursday 9AM-4:30PM
     phone: 412-344-5583
 - id:
-    bioguide: D000563
-    govtrack: 300038
-    thomas: '00326'
-  offices:
-  - id: D000563-carbondale
-    address: 250 W. Cherry St.
-    suite: Suite 115-D
-    city: Carbondale
-    state: IL
-    zip: '62901'
-    latitude: 37.7233822
-    longitude: -89.21730319999999
-    fax: 618-351-1124
-    hours: 8:30 am to 5:00 pm
-    phone: 618-351-1122
-  - id: D000563-chicago
-    address: 230 S. Dearborn St.
-    suite: Suite 3892
-    city: Chicago
-    state: IL
-    zip: '60604'
-    latitude: 41.8784454
-    longitude: -87.63
-    fax: 312-353-0150
-    hours: 8:30 am to 5:00 pm
-    phone: 312-353-4952
-  - id: D000563-rock_island
-    address: 1504 Third Ave.
-    suite: Suite 227
-    city: Rock Island
-    state: IL
-    zip: '61201'
-    latitude: 41.5090535
-    longitude: -90.5782533
-    fax: 309-786-5404
-    hours: 8:30 am to 4:30 pm
-    phone: 309-786-5173
-  - id: D000563-springfield
-    address: 525 S. 8th St.
-    city: Springfield
-    state: IL
-    zip: '62703'
-    latitude: 39.7965137
-    longitude: -89.6451404
-    fax: 217-492-4382
-    hours: 8:30 am to 5:00 pm
-    phone: 217-492-4062
-- id:
-    bioguide: D000594
-    govtrack: 456943
-  offices:
-  - id: D000594-george_west
-    address: 402 Houston St
-    building: George West Library
-    city: George West
-    state: TX
-    zip: '78022'
-    latitude: 28.3378616
-    longitude: -98.1090711
-    hours: 3rd Wednesday of each month 11:30AM-2:30PM by appointment only
-    phone: 830-463-0800
-  - id: D000594-three_rivers
-    address: 102 Leroy St
-    building: Three Rivers Library
-    city: Three Rivers
-    state: TX
-    zip: '78071'
-    latitude: 28.4583002
-    longitude: -98.1826662
-    hours: 3rd Wednesday of each month 3PM-6PM by appointment only
-    phone: 830-463-0800
-  - id: D000594-floresville
-    address: 1103 4th St
-    building: Sam Fore, Jr. Wilson County Public Library
-    city: Floresville
-    state: TX
-    zip: '78114'
-    latitude: 29.13661279999999
-    longitude: -98.1596549
-    hours: 4th Monday of each month 1PM-4PM by appointment only
-    phone: 956-800-6069
-  - id: D000594-karnes_city
-    address: 210 W Calvert Ave
-    suite: '#120'
-    building: Karnes County Annex Building
-    city: Karnes City
-    state: TX
-    zip: '78118'
-    latitude: 28.885213
-    longitude: -97.902683
-    hours: 2nd Tuesday of each month 9AM-5PM by appointment only
-    phone: 830-463-0800
-  - id: D000594-seguin
-    address: 112 N Travis St
-    city: Seguin
-    state: TX
-    zip: '78155'
-    latitude: 29.5694229
-    longitude: -97.96660399999999
-    hours: Mon-Fri 9AM-5PM by appointment only
-    phone: 830-463-0800
-  - id: D000594-alice
-    address: 500 E Main St
-    building: Alice Public Works Department
-    city: Alice
-    state: TX
-    zip: '78332'
-    latitude: 27.7498855
-    longitude: -98.0719668
-    hours: 2nd Thursday of each month 1PM-4PM by appointment only
-    phone: 956-800-6069
-  - id: D000594-falfurrias
-    address: 203 S Calixto Mora Ave
-    building: Ed Rachal Public Library
-    city: Falfurrias
-    state: TX
-    zip: '78355'
-    latitude: 27.2255053
-    longitude: -98.1428968
-    hours: 3rd Tuesday of each month 1PM-4PM by appointment only
-    phone: 956-800-6069
-  - id: D000594-mcallen
-    address: 1400 N McColl Rd
-    suite: Ste 103
-    building: Commerce Center West Building
-    city: McAllen
-    state: TX
-    zip: '78504'
-    latitude: 26.213686
-    longitude: -98.210135
-    hours: Mon-Fri 9AM-5PM by appointment only
-    phone: 956-800-6069
-- id:
     bioguide: D000600
     govtrack: 400108
     thomas: '01717'
@@ -3158,33 +2470,6 @@
     hours: Mon-Fri 9am-5pm
     phone: 239-348-1620
 - id:
-    bioguide: D000616
-    govtrack: 412477
-    thomas: '02062'
-  offices:
-  - id: D000616-winchester
-    address: 200 S. Jefferson St.
-    suite: Suite 311
-    building: Federal Building
-    city: Winchester
-    state: TN
-    zip: '37398'
-    latitude: 35.1850086
-    longitude: -86.1112284
-    fax: 931-962-3435
-    hours: By appointment only
-    phone: 931-962-3180
-  - id: D000616-murfreesboro
-    address: 1500 Medical Center Parkway
-    city: Murfreesboro
-    state: TN
-    zip: '37129'
-    latitude: 35.8612108
-    longitude: -86.417042
-    hours: By appointment only
-    fax: 615-896-8218
-    phone: 615-896-1986
-- id:
     bioguide: D000617
     govtrack: 412505
     thomas: '02096'
@@ -3200,81 +2485,6 @@
     hours: M-F 8:30am-5:00pm
     fax: 425-485-0083
     phone: 425-485-0085
-- id:
-    bioguide: D000618
-    govtrack: 412549
-    thomas: '02138'
-  offices:
-  - id: D000618-billings
-    address: 222 N. 32nd St.
-    suite: Suite 100
-    city: Billings
-    state: MT
-    zip: '59101'
-    latitude: 45.7810512
-    longitude: -108.5125313
-    phone: 406-245-6822
-    fax: 406-245-1607
-  - id: D000618-great_falls
-    address: 104 4th Street North
-    suite: Suite 302
-    city: Great Falls
-    state: MT
-    zip: '59401'
-    latitude: 47.5067244
-    longitude: -111.3009733
-    phone: 406-453-0148
-    fax: 406-453-5379
-  - id: D000618-helena
-    address: 30 W. 14th St.
-    suite: Suite 206
-    city: Helena
-    state: MT
-    zip: '59601'
-    latitude: 46.596642
-    longitude: -112.036443
-    phone: 406-443-3189
-    fax: 406-443-3306
-  - id: D000618-missoula
-    address: 218 E. Front St.
-    suite: Suite 103
-    city: Missoula
-    state: MT
-    zip: '59802'
-    latitude: 46.8699041
-    longitude: -113.9930208
-    phone: 406-549-8198
-    fax: 406-549-0905
-  - id: D000618-sidney
-    address: 609 S. Central Ave.
-    suite: 'Suite #4'
-    building: Central Plaza Building
-    city: Sidney
-    state: MT
-    zip: '59270'
-    latitude: 47.7106368
-    longitude: -104.1606344
-    phone: 406-482-9010
-    fax: 406-482-9059
-  - id: D000618-bozeman
-    address: 1450 Twin Lakes Avenue
-    suite: Suite 201A
-    city: Bozeman
-    state: MT
-    zip: '59718'
-    latitude: 45.6932407
-    longitude: -111.1057594
-    fax: 406-219-2354
-    phone: 406-587-3446
-  - id: D000618-kalispell
-    address: 121 Financial Drive
-    suite: Suite 127
-    city: Kalispell
-    state: MT
-    zip: '59901'
-    latitude: 48.2031272
-    longitude: -114.3377819
-    phone: 406-257-3765
 - id:
     bioguide: D000622
     govtrack: 412533
@@ -3397,29 +2607,6 @@
     longitude: -84.631446
     phone: 513-779-5400
 - id:
-    bioguide: D000628
-    govtrack: 412691
-  offices:
-  - id: D000628-panama_city
-    address: 840 W. 11th St.
-    suite: Suite 2250
-    city: Panama City
-    state: FL
-    zip: '32401'
-    latitude: 30.167961
-    longitude: -85.67189499999999
-    fax: 850-763-3764
-    phone: 850-785-0812
-  - id: D000628-tallahassee
-    address: 300 S. Adams St.
-    city: Tallahassee
-    state: FL
-    zip: '32301'
-    latitude: 30.4395286
-    longitude: -84.2826688
-    fax: 850-891-8620
-    phone: 850-891-8610
-- id:
     bioguide: D000629
     govtrack: 412780
   offices:
@@ -3517,20 +2704,6 @@
     longitude: -88.5593944
     phone: 228-202-5890
 - id:
-    bioguide: E000246
-    govtrack: 456914
-  offices:
-  - id: E000246-hendersonville
-    address: 200 North Grove Street
-    suite: Suite 121
-    city: Hendersonville
-    state: NC
-    zip: '28792'
-    latitude: 35.3159343
-    longitude: -82.4569124
-    fax: 771-200-5795
-    phone: 828-435-7310
-- id:
     bioguide: E000294
     govtrack: 412639
     thomas: '02253'
@@ -3554,119 +2727,6 @@
     latitude: 44.836167
     longitude: -93.5995225
     phone: 952-262-2999
-- id:
-    bioguide: E000295
-    govtrack: 412667
-    thomas: '02283'
-  offices:
-  - id: E000295-cedar_rapids
-    address: 111 Seventh Ave. SE
-    suite: Suite 480
-    city: Cedar Rapids
-    state: IA
-    zip: '52401'
-    latitude: 41.9731139
-    longitude: -91.6645212
-    fax: 319-365-4683
-    hours: 8am-5pm CT
-    phone: 319-365-4504
-  - id: E000295-davenport
-    address: 201 W. Second St.
-    suite: Suite 806
-    city: Davenport
-    state: IA
-    zip: '52801'
-    latitude: 41.5213296
-    longitude: -90.5758645
-    fax: 563-322-0854
-    hours: 8am-5pm CT
-    phone: 563-322-0677
-  - id: E000295-des_moines
-    address: 210 Walnut Street
-    suite: Suite 733
-    building: 733 Federal Building
-    city: Des Moines
-    state: IA
-    zip: '50309'
-    latitude: 41.5864152
-    longitude: -93.6201531
-    fax: 515-284-4937
-    phone: 515-284-4574
-  - id: E000295-sioux_city
-    address: 320 Sixth Street
-    suite: Suite 194
-    building: Federal Building
-    city: Sioux City
-    state: IA
-    zip: '51101'
-    latitude: 42.4960349
-    longitude: -96.40757239999999
-    fax: 712-252-1638
-    phone: 712-252-1550
-  - id: E000295-council_bluffs
-    address: 2146 27 th Avenue
-    suite: Suite 500
-    city: Council Bluffs
-    state: IA
-    zip: '51501'
-    latitude: 41.2357527
-    longitude: -95.8756275
-    fax: 712-352-0087
-    phone: 712-352-1167
-- id:
-    bioguide: E000296
-    govtrack: 412677
-  offices:
-  - id: E000296-philadelphia
-    address: 7174 Ogontz Ave.
-    city: Philadelphia
-    state: PA
-    zip: '19138'
-    latitude: 40.063831
-    longitude: -75.153345
-    fax: 215-276-2939
-    phone: 215-276-0340
-  - id: E000296-philadelphia-1
-    address: 1310 Point Breeze Ave
-    city: Philadelphia
-    state: PA
-    zip: '19146'
-    latitude: 39.93525289999999
-    longitude: -75.1789591
-    fax: 771-200-5094
-    phone: 215-254-3400
-- id:
-    bioguide: E000297
-    govtrack: 412718
-  offices:
-  - id: E000297-new_york
-    address: 163 West 125th Street
-    suite: '#508'
-    building: Harlem State Office Building
-    city: New York
-    state: NY
-    zip: '10027'
-    latitude: 40.8091589
-    longitude: -73.9473251
-    phone: 212-663-3900
-  - id: E000297-new_york-1
-    address: 720 West 181st Street
-    suite: Suite 2
-    city: New York
-    state: NY
-    zip: '10033'
-    latitude: 40.8502935
-    longitude: -73.9368293
-    phone: 212-497-5959
-  - id: E000297-bronx
-    address: 3107 Kingsbridge Avenue
-    city: Bronx
-    state: NY
-    zip: '10463'
-    latitude: 40.8801727
-    longitude: -73.9090502
-    hours: By appointment only
-    phone: 646-740-3632
 - id:
     bioguide: E000298
     govtrack: 412735
@@ -3731,61 +2791,6 @@
     longitude: -96.837042
     hours: By appointment only
     phone: 202-913-4115
-- id:
-    bioguide: F000446
-    govtrack: 456818
-  offices:
-  - id: F000446-fort_dodge
-    address: 723 Central Avenue
-    city: Fort Dodge
-    state: IA
-    zip: '50501'
-    latitude: 42.5048681
-    longitude: -94.187658
-    phone: 515-302-7060
-  - id: F000446-sioux_city
-    address: 320 6th Street
-    suite: Room 112
-    city: Sioux City
-    state: IA
-    zip: '51101'
-    latitude: 42.4960349
-    longitude: -96.40757239999999
-    phone: 712-224-4692
-  - id: F000446-council_bluffs
-    address: 149 West Broadway
-    city: Council Bluffs
-    state: IA
-    zip: '51503'
-    latitude: 41.2623729
-    longitude: -95.84523159999999
-    phone: 712-256-5653
-- id:
-    bioguide: F000450
-    govtrack: 400643
-    thomas: '01791'
-  offices:
-  - id: F000450-boone
-    address: 400 Shadowline Dr.
-    suite: Suite 205
-    city: Boone
-    state: NC
-    zip: '28607'
-    latitude: 36.2033658
-    longitude: -81.65849589999999
-    fax: 336-778-2290
-    hours: Mon-Fri 9am-5pm
-    phone: 828-265-0240
-  - id: F000450-mayodan
-    address: 208 W. Main St
-    city: Mayodan
-    state: NC
-    zip: '27027'
-    latitude: 36.4128417
-    longitude: -79.967246
-    fax: 336-778-2290
-    hours: Monday - Friday, 9am - 5pm
-    phone: 336-778-0211
 - id:
     bioguide: F000454
     govtrack: 412257
@@ -3905,20 +2910,6 @@
     longitude: -96.7028722
     fax: 402-476-8753
     phone: 402-441-4600
-- id:
-    bioguide: F000466
-    govtrack: 412721
-  offices:
-  - id: F000466-langhorne
-    address: 1717 Langhorne Newtown Rd.
-    suite: Suite 225
-    city: Langhorne
-    state: PA
-    zip: '19047'
-    latitude: 40.2160953
-    longitude: -74.93083589999999
-    fax: 215-579-8109
-    phone: 215-579-8102
 - id:
     bioguide: F000468
     govtrack: 412824
@@ -4044,28 +3035,6 @@
     latitude: 40.8107323
     longitude: -96.7029892
     phone: 402-438-1598
-- id:
-    bioguide: F000475
-    govtrack: 456869
-  offices:
-  - id: F000475-rochester
-    address: 2746 Superior Drive NW
-    suite: Suite 100
-    city: Rochester
-    state: MN
-    zip: '55901'
-    latitude: 44.0522535
-    longitude: -92.5237227
-    phone: 507-577-6140
-  - id: F000475-new_ulm
-    address: 110 N. Minnesota St.
-    suite: Suite 5
-    city: New Ulm
-    state: MN
-    zip: '56073'
-    latitude: 44.3149509
-    longitude: -94.4601631
-    phone: 507-577-6151
 - id:
     bioguide: F000476
     govtrack: 456890
@@ -4255,74 +3224,6 @@
     longitude: -91.66403749999999
     fax: 319-363-7179
     phone: 319-363-6832
-- id:
-    bioguide: G000546
-    govtrack: 400158
-    thomas: '01656'
-  offices:
-  - id: G000546-st__joseph
-    address: 411 Jules St.
-    suite: Room 111
-    city: St. Joseph
-    state: MO
-    zip: '64501'
-    latitude: 39.7685973
-    longitude: -94.8548563
-    fax: 816-749-0801
-    phone: 816-749-0800
-  - id: G000546-troy
-    address: 201 Main St
-    suite: Rm 50
-    city: Troy
-    state: MO
-    zip: '63379'
-    latitude: 38.98025579999999
-    longitude: -90.9822535
-    phone: 636-622-7106
-  - id: G000546-hannibal
-    address: 6079 Co Rd 425
-    city: Hannibal
-    state: MO
-    zip: '63401'
-    latitude: 39.7251069
-    longitude: -91.44607649999999
-    phone: 573-221-3400
-  - id: G000546-kansas_city
-    address: 12200 North Ambassador Dr
-    suite: Suite 234
-    city: Kansas City
-    state: MO
-    zip: '64163'
-    latitude: 39.3136895
-    longitude: -94.6842439
-    fax: 816-792-0694
-    phone: 816-792-3976
-- id:
-    bioguide: G000553
-    govtrack: 400653
-    thomas: '01803'
-  offices:
-  - id: G000553-houston
-    address: 3003 South Loop West
-    suite: Suite 460
-    city: Houston
-    state: TX
-    zip: '77054'
-    latitude: 29.6765115
-    longitude: -95.4252617
-    fax: 713-383-9202
-    hours: M-F 9AM-5PM CST
-    phone: 713-383-9234
-  - id: G000553-missouri_city
-    address: 2440 Texas Parkway
-    suite: Suite 115
-    city: Missouri City
-    state: TX
-    zip: '77489'
-    latitude: 29.5918756
-    longitude: -95.52735849999999
-    fax: 713-383-9202
-    phone: 713-383-9234
 - id:
     bioguide: G000555
     govtrack: 412223
@@ -4651,27 +3552,6 @@
     hours: Every 1st, 3rd, and 5th Wednesday, 12-4pm
     phone: 973-814-4076
 - id:
-    bioguide: G000586
-    govtrack: 412774
-  offices:
-  - id: G000586-melrose_park
-    address: 125 N 19th Ave
-    suite: Suite A
-    city: Melrose Park
-    state: IL
-    zip: '60160'
-    latitude: 41.89191690000001
-    longitude: -87.8563183
-    phone: 773-342-0774
-  - id: G000586-chicago
-    address: 4376 S Archer Ave
-    city: Chicago
-    state: IL
-    zip: '60632'
-    latitude: 41.8139969
-    longitude: -87.7048106
-    phone: 773-475-0833
-- id:
     bioguide: G000587
     govtrack: 412827
   offices:
@@ -4735,36 +3615,6 @@
     longitude: -88.81370590000002
     phone: 662-324-0007
 - id:
-    bioguide: G000592
-    govtrack: 412842
-  offices:
-  - id: G000592-bangor
-    address: 6 State St
-    suite: Suite 101
-    city: Bangor
-    state: ME
-    zip: 04401-5112
-    latitude: 44.8023
-    longitude: -68.77015
-    phone: 207-249-7400
-  - id: G000592-caribou
-    address: 7 Hatch Dr
-    suite: Suite 230
-    city: Caribou
-    state: ME
-    zip: 04736-2159
-    latitude: 46.85918
-    longitude: -68.01637
-    phone: 207-492-6009
-  - id: G000592-lewiston
-    address: 179 Lisbon St
-    city: Lewiston
-    state: ME
-    zip: 04240-7248
-    latitude: 44.09552
-    longitude: -70.21691
-    phone: 207-241-6767
-- id:
     bioguide: G000593
     govtrack: 456809
   offices:
@@ -4812,30 +3662,6 @@
     latitude: 33.7676597
     longitude: -118.1969456
     phone: 562-512-8489
-- id:
-    bioguide: G000599
-    govtrack: 456923
-  offices:
-  - id: G000599-new_york
-    address: 290 Broadway
-    suite: Suite 291
-    building: Ted Weiss Federal Building
-    city: New York
-    state: NY
-    zip: '10007'
-    latitude: 40.71506309999999
-    longitude: -74.0053199
-    phone: 212-822-7878
-  - id: G000599-brooklyn
-    address: 254 36 Street
-    building: Industry City
-    suite: B-329
-    city: Brooklyn
-    state: NY
-    zip: '11232'
-    latitude: 40.6564675
-    longitude: -74.0067606
-    phone: 718-312-7575
 - id:
     bioguide: G000600
     govtrack: 456949
@@ -5012,34 +3838,6 @@
     longitude: -85.5057861
     phone: 931-400-7080
 - id:
-    bioguide: H000874
-    govtrack: 400189
-    thomas: '00566'
-  offices:
-  - id: H000874-greenbelt
-    address: 6500 Cherrywood Ln.
-    suite: Suite 310
-    building: U.S. District Courthouse
-    city: Greenbelt
-    state: MD
-    zip: '20770'
-    latitude: 39.0089504
-    longitude: -76.8952351
-    fax: 301-474-4697
-    hours: Mon-Fri 9am-5pm
-    phone: 301-474-0119
-  - id: H000874-white_plains
-    address: 4475 Regency Pl.
-    suite: Suite 203
-    city: White Plains
-    state: MD
-    zip: '20695'
-    latitude: 38.5923982
-    longitude: -76.9415779
-    fax: 301-843-1331
-    hours: Mon-Fri 9am-5pm
-    phone: 301-843-1577
-- id:
     bioguide: H001042
     govtrack: 412200
     thomas: '01844'
@@ -5163,31 +3961,6 @@
     longitude: -76.07672699999999
     hours: By appointment only
 - id:
-    bioguide: H001058
-    govtrack: 412437
-    thomas: '02028'
-  offices:
-  - id: H001058-portage
-    address: 5228 Lovers Lane
-    suite: Suite 108
-    city: Portage
-    state: MI
-    zip: '49002'
-    latitude: 42.2414616
-    longitude: -85.5756395
-    fax: 771-200-5821
-    phone: 269-569-8595
-  - id: H001058-holland
-    address: 170 College Ave
-    suite: Suite 160
-    city: Holland
-    state: MI
-    zip: '49423'
-    latitude: 42.7909902
-    longitude: -86.1046581
-    fax: 771-200-5821
-    phone: 616-251-6741
-- id:
     bioguide: H001061
     govtrack: 412494
     thomas: '02079'
@@ -5256,32 +4029,6 @@
     latitude: 36.2004531
     longitude: -115.1211472
     phone: 702-963-9360
-- id:
-    bioguide: H001067
-    govtrack: 412550
-    thomas: '02140'
-  offices:
-  - id: H001067-fayetteville
-    address: 225 Green Street
-    suite: Suite 202
-    city: Fayetteville
-    state: NC
-    zip: '28301'
-    latitude: 35.054944
-    longitude: -78.877151
-    fax: 910-817-7202
-    hours: Mon-Fri 8:30am-5:30pm
-    phone: 910-997-2070
-  - id: H001067-southern_pines
-    address: 340 Commerce Ave
-    suite: Suite 16
-    city: Southern Pines
-    state: NC
-    zip: '28387'
-    latitude: 35.1617451
-    longitude: -79.42547449999999
-    hours: Mon-Fri 9:00am-5:00pm
-    phone: 910-910-1924
 - id:
     bioguide: H001068
     govtrack: 412511
@@ -5426,51 +4173,6 @@
     longitude: -93.2188889
     phone: 337-656-2833
 - id:
-    bioguide: H001079
-    govtrack: 412743
-  offices:
-  - id: H001079-jackson
-    address: 190 East Capitol St.
-    suite: '#550'
-    city: Jackson
-    state: MS
-    zip: '39201'
-    latitude: 32.3004269
-    longitude: -90.1867448
-    fax: 202-228-6004
-    phone: 601-965-4459
-  - id: H001079-oxford
-    address: 911 Jackson Ave.
-    suite: '#249'
-    city: Oxford
-    state: MS
-    zip: '38655'
-    latitude: 34.3672392
-    longitude: -89.5212463
-    fax: 662-236-7618
-    phone: 662-236-1018
-  - id: H001079-gulfport
-    address: 2012 15th Street
-    suite: '#451'
-    city: Gulfport
-    state: MS
-    zip: '39501'
-    latitude: 30.3701149
-    longitude: -89.0870838
-    fax: 228-867-9789
-    phone: 228-867-9710
-  - id: H001079-brookhaven
-    address: 117 W. Cherokee St
-    suite: Suite C
-    city: Brookhaven
-    state: MS
-    zip: '39601'
-    latitude: 31.5784172
-    longitude: -90.4467153
-    hours: Tuesday and Wednesday 8:00AM-5:00PM and by appointment
-    phone: 601-748-8024
-    fax: 202-224-7444
-- id:
     bioguide: H001081
     govtrack: 412763
   offices:
@@ -5609,36 +4311,6 @@
     longitude: -121.3269575
     phone: 209-579-5458
 - id:
-    bioguide: H001091
-    govtrack: 456816
-  offices:
-  - id: H001091-waterloo
-    address: 531 Commercial St.
-    suite: Suite 302
-    city: Waterloo
-    state: IA
-    zip: '50701'
-    latitude: 42.4953157
-    longitude: -92.33964970000001
-    phone: 319-266-6925
-  - id: H001091-dubuque
-    address: 1050 Main St.
-    city: Dubuque
-    state: IA
-    zip: '52001'
-    latitude: 42.502919
-    longitude: -90.6681282
-    phone: 563-557-7789
-  - id: H001091-cedar_rapids
-    address: 111 7th Avenue SE
-    suite: Suite 580
-    city: Cedar Rapids
-    state: IA
-    zip: '52401'
-    latitude: 41.9726414
-    longitude: -91.66403749999999
-    phone: 319-364-2288
-- id:
     bioguide: H001093
     govtrack: 456903
   offices:
@@ -5664,28 +4336,6 @@
     hours: By appointment only
     phone: 541-465-6732
 - id:
-    bioguide: H001095
-    govtrack: 456946
-  offices:
-  - id: H001095-houston
-    address: 5599 San Felipe St.
-    suite: Suite 950
-    city: Houston
-    state: TX
-    zip: '77056'
-    latitude: 29.7495798
-    longitude: -95.47401289999999
-    phone: 832-357-0555
-  - id: H001095-tomball
-    address: 990 Village Square Dr.
-    suite: G-900
-    city: Tomball
-    state: TX
-    zip: '77375'
-    latitude: 30.0962887
-    longitude: -95.6254434
-    phone: 346-246-7355
-- id:
     bioguide: H001096
     govtrack: 456951
   offices:
@@ -5707,39 +4357,6 @@
     latitude: 42.8524118
     longitude: -106.3248378
     phone: 307-261-6595
-- id:
-    bioguide: I000056
-    govtrack: 400196
-    thomas: '01640'
-  offices:
-  - id: I000056-escondido
-    address: 221 W. Crest St
-    suite: '#110'
-    city: Escondido
-    state: CA
-    zip: '92025'
-    latitude: 33.1304548
-    longitude: -117.0882911
-    phone: 760-304-7575
-  - id: I000056-santee
-    address: 10601 Magnolia Ave
-    building: Bldg 6
-    city: Santee
-    state: CA
-    zip: '92071'
-    latitude: 32.8705949
-    longitude: -116.9707658
-    hours: By appointment only
-    phone: 760-304-7575
-  - id: I000056-temecula
-    address: 41000 Main St.
-    city: Temecula
-    state: CA
-    zip: '92590'
-    latitude: 33.4943342
-    longitude: -117.1469259
-    hours: By appointment only
-    phone: 760-304-7575
 - id:
     bioguide: I000058
     govtrack: 456905
@@ -5935,37 +4552,6 @@
     longitude: -93.2312895
     phone: 337-423-4232
 - id:
-    bioguide: J000301
-    govtrack: 412816
-  offices:
-  - id: J000301-rapid_city
-    address: 2525 W Main St
-    suite: Suite 310
-    city: Rapid City
-    state: SD
-    zip: 57702-0901
-    latitude: 44.08216
-    longitude: -103.26037
-    phone: 605-646-6454
-  - id: J000301-sioux_falls
-    address: 230 S Phillips Avenue
-    suite: Suite 307
-    city: Sioux Falls
-    state: SD
-    zip: '57104'
-    latitude: 43.5449278
-    longitude: -96.7263614
-    phone: 605-275-2868
-  - id: J000301-aberdeen
-    address: 115 4th Ave SE
-    suite: Suite 107A
-    city: Aberdeen
-    state: SD
-    zip: '57401'
-    latitude: 45.4616312
-    longitude: -98.4857808
-    phone: 605-622-1060
-- id:
     bioguide: J000302
     govtrack: 412812
   offices:
@@ -6069,20 +4655,6 @@
     hours: By appointment only
     fax: 619-280-5311
     phone: 619-280-5353
-- id:
-    bioguide: J000307
-    govtrack: 456907
-  offices:
-  - id: J000307-warren
-    address: 30500 Van Dyke Avenue
-    suite: Suite 306
-    building: Warren District Office
-    city: Warren
-    state: MI
-    zip: '48093'
-    latitude: 42.51793989999999
-    longitude: -83.0278453
-    phone: 586-498-7122
 - id:
     bioguide: J000309
     govtrack: 456899
@@ -6365,41 +4937,6 @@
     longitude: -77.4684352
     phone: 540-369-7667
 - id:
-    bioguide: K000385
-    govtrack: 412595
-    thomas: '02190'
-  offices:
-  - id: K000385-matteson
-    address: 600 Town Center Road
-    suite: Suite 505
-    city: Matteson
-    state: IL
-    zip: '60443'
-    latitude: 41.5045381
-    longitude: -87.7382253
-    fax: 708-679-0216
-    hours: 9:00am-5:00pm
-    phone: 708-679-0078
-  - id: K000385-chicago
-    address: 1642 E. 56th Street
-    suite: Suite 110
-    city: Chicago
-    state: IL
-    zip: '60637'
-    latitude: 41.7937739
-    longitude: -87.5846617
-    hours: By appointment
-    phone: 773-321-2001
-  - id: K000385-danville
-    address: 425 N. Gilbert Street
-    suite: Suite 5
-    city: Danville
-    state: IL
-    zip: '61832'
-    latitude: 40.1315521
-    longitude: -87.6351607
-    phone: 217-516-4556
-- id:
     bioguide: K000388
     govtrack: 412673
     thomas: '02294'
@@ -6473,19 +5010,6 @@
     longitude: -121.9416671
     fax: 408-436-2721
     phone: 408-436-2720
-- id:
-    bioguide: K000391
-    govtrack: 412701
-  offices:
-  - id: K000391-schaumburg
-    address: 1701 E. Woodfield Rd.
-    suite: Suite 704
-    city: Schaumburg
-    state: IL
-    zip: '60173'
-    latitude: 42.042839
-    longitude: -88.0382131
-    phone: 847-413-1959
 - id:
     bioguide: K000392
     govtrack: 412724
@@ -6614,117 +5138,6 @@
     longitude: -93.2338281
     phone: 337-573-6800
 - id:
-    bioguide: K000397
-    govtrack: 456802
-  offices:
-  - id: K000397-mission_viejo
-    address: 200 Civic Center
-    building: Mission Viejo City Hall
-    city: Mission Viejo
-    state: CA
-    zip: '92691'
-    latitude: 33.5963427
-    longitude: -117.659947
-    hours: Wed-Fri 9AM-5PM
-    phone: 949-268-6706
-  - id: K000397-anaheim
-    address: 180 N. Riverview Dr.
-    suite: Suite 150
-    city: Anaheim
-    state: CA
-    zip: '92808'
-    latitude: 33.8696387
-    longitude: -117.7427434
-    phone: 714-984-2440
-- id:
-    bioguide: K000398
-    govtrack: 456917
-  offices:
-  - id: K000398-mountainside
-    address: 1385 US Highway 22 East
-    building: Mountainside Borough Hall
-    city: Mountainside
-    state: NJ
-    zip: '07092'
-    latitude: 40.6718005
-    longitude: -74.3559219
-    hours: First Friday of every month 9:00AM - 1:00PM
-  - id: K000398-budd_lake
-    address: 204 Flanders-Drakestown Road
-    building: Mount Olive Township Municipal Building
-    suite: Municipal Council Chambers
-    city: Budd Lake
-    state: NJ
-    zip: '07828'
-    latitude: 40.8466934
-    longitude: -74.74492959999999
-    hours: First Tuesday of every month 9:00AM - 1:00PM
-  - id: K000398-hopatcong
-    address: 111 River Styx Road
-    building: Hopatcong Borough Municipal Building
-    city: Hopatcong
-    state: NJ
-    zip: '07843'
-    latitude: 40.9337463
-    longitude: -74.6596083
-    hours: First Monday of every month 9:00AM - 1:00PM
-  - id: K000398-bernardsville
-    address: 75 Claremont Road
-    suite: Suite 206
-    city: Bernardsville
-    state: NJ
-    zip: '07924'
-    latitude: 40.7205486
-    longitude: -74.5711153
-    phone: 908-547-3307
-  - id: K000398-flemington
-    address: 71 Main St
-    suite: Building 1, Second Floor Executive Meeting
-    building: Hunterdon County Admin. Building
-    city: Flemington
-    state: NJ
-    zip: '08822'
-    latitude: 40.5104545
-    longitude: -74.8594372
-    hours: First Thursday of every month 9:00AM - 1:00PM
-  - id: K000398-washington
-    address: 100 Belvidere Avenue
-    suite: Second Floor Council Chambers
-    city: Washington
-    state: NJ
-    zip: '07882'
-    latitude: 40.7599447
-    longitude: -74.9827377
-    hours: First Wednesday of every month 9:00AM - 1:00PM
-- id:
-    bioguide: K000399
-    govtrack: 456947
-  offices:
-  - id: K000399-onley
-    address: 25020 Shore Parkway
-    suite: 1B
-    city: Onley
-    state: VA
-    zip: '23418'
-    phone: 757-666-6020
-  - id: K000399-suffolk
-    address: 130 S. Saratoga Street
-    city: Suffolk
-    state: VA
-    zip: '23434'
-    latitude: 36.7279397
-    longitude: -76.5846552
-    phone: 757-942-6050
-  - id: K000399-virginia_beach
-    address: 283 Constitution Drive
-    suite: Suite 900
-    city: Virginia Beach
-    state: VA
-    zip: '23462'
-    latitude: 36.8423745
-    longitude: -76.1316844
-    phone: 757-364-7650
-- id:
     bioguide: K000400
     govtrack: 456884
   offices:
@@ -6737,20 +5150,6 @@
     latitude: 34.0623476
     longitude: -118.3382892
     phone: 323-965-1422
-- id:
-    bioguide: K000401
-    govtrack: 456881
-  offices:
-  - id: K000401-rocklin
-    address: 6538 Lonetree Blvd
-    suite: Suite 200
-    city: Rocklin
-    state: CA
-    zip: '95765'
-    latitude: 38.8044598
-    longitude: -121.2969999
-    hours: Mon–Fri 9:00am–5:00pm
-    phone: 916-724-2575
 - id:
     bioguide: K000402
     govtrack: 456957
@@ -6853,21 +5252,6 @@
     latitude: 35.4494421
     longitude: -97.72851449999999
     phone: 405-373-1958
-- id:
-    bioguide: L000557
-    govtrack: 400233
-    thomas: '01583'
-  offices:
-  - id: L000557-east_hartford
-    address: 361 Main Street
-    suite: 3rd Floor
-    city: East Hartford
-    state: CT
-    zip: '06118'
-    latitude: 41.7471866
-    longitude: -72.6365838
-    fax: 860-278-2111
-    phone: 860-278-8888
 - id:
     bioguide: L000560
     govtrack: 400232
@@ -7020,57 +5404,6 @@
     fax: 833-702-2620
     phone: 575-252-6188
 - id:
-    bioguide: L000571
-    govtrack: 412294
-    thomas: '01960'
-  offices:
-  - id: L000571-cheyenne
-    address: 2120 Capitol Avenue
-    suite: Suite 2007
-    building: Federal Center
-    city: Cheyenne
-    state: WY
-    zip: '82001'
-    latitude: 41.137446
-    longitude: -104.8189684
-    phone: 307-772-2477
-  - id: L000571-cody
-    address: 1285 Sheridan Avenue
-    suite: Suite 215
-    city: Cody
-    state: WY
-    zip: '82414'
-    latitude: 44.5263008
-    longitude: -109.0626999
-    phone: 307-527-9444
-  - id: L000571-casper
-    address: 100 East B Street
-    suite: Suite 3201
-    building: Dick Cheney Federal Building
-    city: Casper
-    state: WY
-    zip: '82602'
-    latitude: 42.8524118
-    longitude: -106.3248378
-    phone: 307-261-6572
-  - id: L000571-sundance
-    address: 120 North 4th Street
-    city: Sundance
-    state: WY
-    zip: '82729'
-    latitude: 44.4061104
-    longitude: -104.3778344
-    phone: 307-283-3461
-  - id: L000571-afton
-    address: 80 1st Avenue
-    suite: Suite 105
-    city: Afton
-    state: WY
-    zip: '83110'
-    latitude: 42.731235
-    longitude: -110.931562
-    phone: 307-248-1736
-- id:
     bioguide: L000575
     govtrack: 412464
     thomas: '02050'
@@ -7163,31 +5496,6 @@
     latitude: 34.0450572
     longitude: -118.4493949
     phone: 323-651-1040
-- id:
-    bioguide: L000583
-    govtrack: 412624
-    thomas: '02238'
-  offices:
-  - id: L000583-cartersville
-    address: 135 W. Cherokee Ave.
-    suite: Suite 122
-    city: Cartersville
-    state: GA
-    zip: '30120'
-    latitude: 34.1658228
-    longitude: -84.7997815
-    hours: By appointment only
-    phone: 770-429-1776
-  - id: L000583-woodstock
-    address: 9898 Highway 92
-    suite: Suite 100
-    city: Woodstock
-    state: GA
-    zip: '30188'
-    latitude: 34.085747
-    longitude: -84.523949
-    fax: 770-517-7427
-    phone: 770-429-1776
 - id:
     bioguide: L000585
     govtrack: 412674
@@ -7328,28 +5636,6 @@
     longitude: -73.1980726
     phone: 631-289-1097
 - id:
-    bioguide: L000599
-    govtrack: 456924
-  offices:
-  - id: L000599-mahopac
-    address: 60 McAlpin Ave
-    city: Mahopac
-    state: NY
-    zip: '10541'
-    latitude: 41.3774662
-    longitude: -73.7236307
-    hours: By appointment only
-    phone: 845-743-7130
-  - id: L000599-pearl_river
-    address: One Blue Hill Plaza
-    suite: Third Floor
-    city: Pearl River
-    state: NY
-    zip: '10965'
-    latitude: 41.0468845
-    longitude: -74.0076878
-    phone: 845-201-2060
-- id:
     bioguide: L000600
     govtrack: 456927
   offices:
@@ -7463,19 +5749,6 @@
     hours: First and third Thursday of every month 10AM-2PM
     phone: 412-214-5000
 - id:
-    bioguide: L000603
-    govtrack: 456942
-  offices:
-  - id: L000603-magnolia
-    address: 18230 FM 1488
-    suite: Suite 308
-    city: Magnolia
-    state: TX
-    zip: '77354'
-    latitude: 30.2185068
-    longitude: -95.7460274
-    phone: 281-305-7890
-- id:
     bioguide: M000133
     govtrack: 400253
     thomas: '00735'
@@ -7499,27 +5772,6 @@
     latitude: 42.3609639
     longitude: -71.06031329999999
     phone: 617-565-8519
-- id:
-    bioguide: M000194
-    govtrack: 456843
-  offices:
-  - id: M000194-daniel_island
-    address: 900 Island Park Dr.
-    suite: Suite 260
-    city: Daniel Island
-    state: SC
-    zip: '29492'
-    latitude: 32.8622293
-    longitude: -79.9108786
-    phone: 843-352-7572
-  - id: M000194-beaufort
-    address: 710 Boundary St.
-    city: Beaufort
-    state: SC
-    zip: '29902'
-    latitude: 32.4393773
-    longitude: -80.67046309999999
-    phone: 843-521-2530
 - id:
     bioguide: M000312
     govtrack: 400263
@@ -7574,66 +5826,6 @@
     state: NY
     zip: '11209'
     phone: 718-306-1620
-- id:
-    bioguide: M000355
-    govtrack: 300072
-    thomas: '01395'
-  offices:
-  - id: M000355-bowling_green
-    address: 241 E. Main St.
-    suite: Room 102
-    building: Federal Building
-    city: Bowling Green
-    state: KY
-    zip: '42101'
-    latitude: 36.9948956
-    longitude: -86.4430273
-    phone: 270-781-1673
-  - id: M000355-fort_wright
-    address: 1885 Dixie Hwy.
-    suite: Suite 345
-    city: Fort Wright
-    state: KY
-    zip: '41011'
-    latitude: 39.0575706
-    longitude: -84.542929
-    phone: 859-578-0188
-  - id: M000355-lexington
-    address: 771 Corporate Dr.
-    suite: Suite 108
-    city: Lexington
-    state: KY
-    zip: '40503'
-    latitude: 38.0134107
-    longitude: -84.5524557
-    phone: 859-224-8286
-  - id: M000355-london
-    address: 300 S. Main St.
-    suite: Suite 310
-    city: London
-    state: KY
-    zip: '40741'
-    latitude: 37.1258183
-    longitude: -84.0809548
-    phone: 606-864-2026
-  - id: M000355-louisville
-    address: 601 W. Broadway
-    suite: Room 630
-    city: Louisville
-    state: KY
-    zip: '40202'
-    latitude: 38.2469833
-    longitude: -85.7624677
-    phone: 502-582-6304
-  - id: M000355-paducah
-    address: 501 Broadway Street
-    suite: Suite B36
-    city: Paducah
-    state: KY
-    zip: '42001'
-    latitude: 37.086327
-    longitude: -88.5997836
-    phone: 270-442-4554
 - id:
     bioguide: M000687
     govtrack: 407672
@@ -7941,31 +6133,6 @@
     fax: 877-857-0322
     phone: 907-456-0233
 - id:
-    bioguide: M001157
-    govtrack: 400654
-    thomas: '01804'
-  offices:
-  - id: M001157-college_station
-    address: 175 Century Square Drive
-    suite: Suite 210
-    city: College Station
-    state: TX
-    zip: '77840'
-    latitude: 30.6262948
-    longitude: -96.3385524
-    fax: 979-431-5180
-    phone: 979-431-6480
-  - id: M001157-austin
-    address: 11614 FM2244
-    suite: Suite 160
-    city: Austin
-    state: TX
-    zip: '78738'
-    latitude: 30.267153
-    longitude: -97.7430608
-    fax: 512-473-0514
-    phone: 512-770-8929
-- id:
     bioguide: M001160
     govtrack: 400661
     thomas: '01811'
@@ -8097,30 +6264,6 @@
     latitude: 38.6511457
     longitude: -121.0659062
 - id:
-    bioguide: M001184
-    govtrack: 412503
-    thomas: '02094'
-  offices:
-  - id: M001184-crescent_springs
-    address: 541 Buttermilk Pike
-    suite: Suite 208
-    city: Crescent Springs
-    state: KY
-    zip: '41017'
-    latitude: 39.0486598
-    longitude: -84.5777416
-    fax: 859-426-0061
-    hours: Monday-Friday 9:00AM-5:00PM
-    phone: 859-426-0080
-  - id: M001184-lagrange
-    address: 110 W. Jefferson St.
-    suite: Suite 100
-    city: LaGrange
-    state: KY
-    zip: '40031'
-    hours: By appointment
-    phone: 502-265-9119
-- id:
     bioguide: M001188
     govtrack: 412560
     thomas: '02148'
@@ -8166,84 +6309,6 @@
     latitude: 42.8016973
     longitude: -85.5077103
     phone: 616-528-7100
-- id:
-    bioguide: M001196
-    govtrack: 412632
-    thomas: '02246'
-  offices:
-  - id: M001196-salem
-    address: 21 Front St.
-    city: Salem
-    state: MA
-    zip: '01970'
-    latitude: 42.5204343
-    longitude: -70.8944236
-    fax: 771-200-5585
-    phone: 978-531-1669
-- id:
-    bioguide: M001198
-    govtrack: 412704
-  offices:
-  - id: M001198-kansas_city
-    address: 400 State Ave
-    suite: Suite 1006
-    city: Kansas City
-    state: KS
-    zip: '66101'
-    latitude: 39.1173784
-    longitude: -94.6182757
-    phone: 913-549-1570
-  - id: M001198-overland_park
-    address: 7011 W. 121st Street
-    suite: Suite 100
-    city: Overland Park
-    state: KS
-    zip: '66209'
-    phone: 913-879-7070
-  - id: M001198-topeka
-    address: 800 SW Jackson Street
-    suite: Suite 600
-    city: Topeka
-    state: KS
-    zip: '66612'
-    latitude: 39.0486929
-    longitude: -95.67558439999999
-    phone: 785-414-7501
-  - id: M001198-pittsburg
-    address: 402B North Broadway
-    city: Pittsburg
-    state: KS
-    zip: '66762'
-    latitude: 37.411468
-    longitude: -94.70428629999999
-    phone: 620-404-7016
-  - id: M001198-wichita
-    address: 100 S. Market
-    suite: Suite 102
-    city: Wichita
-    state: KS
-    zip: '67202'
-    latitude: 37.6857953
-    longitude: -97.3367414
-    phone: 316-803-6120
-  - id: M001198-salina
-    address: 204 S. Santa Fe Avenue
-    suite: Suite 1
-    city: Salina
-    state: KS
-    zip: '67401'
-    latitude: 38.8379193
-    longitude: -97.60952909999999
-    phone: 785-829-9000
-  - id: M001198-garden_city
-    address: 921 Larue Street
-    suite: Suite C
-    city: Garden City
-    state: KS
-    zip: '67846'
-    latitude: 37.9716827
-    longitude: -100.8370174
-    phone: 620-765-7800
 - id:
     bioguide: M001199
     govtrack: 412698
@@ -8413,44 +6478,6 @@
     longitude: -84.4610477
     phone: 470-773-6330
 - id:
-    bioguide: M001210
-    govtrack: 412845
-  offices:
-  - id: M001210-greenville
-    address: 1105 Corporate Drive
-    suite: Suite C
-    city: Greenville
-    state: NC
-    zip: '27858'
-    latitude: 35.5806764
-    longitude: -77.35680359999999
-    phone: 252-931-1003
-  - id: M001210-manteo
-    address: 954 Marshall C. Collins Dr
-    suite: Room 194
-    city: Manteo
-    state: NC
-    zip: '27954'
-    latitude: 35.8899449
-    longitude: -75.6652654
-    phone: 252-230-3549
-  - id: M001210-jacksonville
-    address: 815 New Bridge Street
-    city: Jacksonville
-    state: NC
-    zip: '28540'
-    latitude: 34.7496251
-    longitude: -77.420987
-    phone: 910-937-6929
-  - id: M001210-new_bern
-    address: 2402 Dr. M.L.K. Jr. Blvd.
-    city: New Bern
-    state: NC
-    zip: '28562'
-    latitude: 35.1064547
-    longitude: -77.0791134
-    phone: 252-636-6612
-- id:
     bioguide: M001211
     govtrack: 456820
   offices:
@@ -8549,50 +6576,6 @@
     fax: 219-795-1850
     phone: 219-795-1844
 - id:
-    bioguide: M001215
-    govtrack: 456817
-  offices:
-  - id: M001215-indianola
-    address: 126 N Howard Street
-    city: Indianola
-    state: IA
-    zip: '50125'
-    latitude: 41.3611821
-    longitude: -93.56066039999999
-    phone: 515-808-6040
-  - id: M001215-davenport
-    address: 201 W Second Street
-    suite: Suite 705
-    city: Davenport
-    state: IA
-    zip: '52801'
-    latitude: 41.5209702
-    longitude: -90.5758439
-    phone: 563-232-0930
-- id:
-    bioguide: M001216
-    govtrack: 456889
-  offices:
-  - id: M001216-port_orange
-    address: 1000 City Center Circle
-    city: Port Orange
-    state: FL
-    zip: '32129'
-    latitude: 29.12647699999999
-    longitude: -81.0207542
-    hours: By appointment only
-    phone: 386-238-9711
-  - id: M001216-lake_mary
-    address: 1525 International Pkwy
-    suite: Number 1051
-    city: Lake Mary
-    state: FL
-    zip: '32746'
-    latitude: 28.7849195
-    longitude: -81.3567486
-    hours: By appointment only
-    phone: 407-638-7900
-- id:
     bioguide: M001217
     govtrack: 456893
   offices:
@@ -8639,17 +6622,6 @@
     longitude: -84.1406226
     phone: 770-232-3005
 - id:
-    bioguide: M001219
-    govtrack: 456896
-  offices:
-  - id: M001219-hagatna
-    address: 330 Hernan Cortez Avenue
-    suite: Suite 300
-    city: Hagatna
-    state: GU
-    zip: '96910'
-    phone: 671-922-6673
-- id:
     bioguide: M001220
     govtrack: 456904
   offices:
@@ -8664,24 +6636,6 @@
     longitude: -85.76219019999999
     hours: Tuesday-Thursday
     phone: 502-582-5129
-- id:
-    bioguide: M001222
-    govtrack: 456929
-  offices:
-  - id: M001222-parma
-    address: ''
-    city: Parma
-    state: OH
-    zip: ''
-    hours: By appointment only
-    phone: 440-692-6120
-  - id: M001222-medina
-    address: ''
-    city: Medina
-    state: OH
-    zip: ''
-    hours: By appointment only
-    phone: 330-661-6654
 - id:
     bioguide: M001223
     govtrack: 456937
@@ -8822,20 +6776,6 @@
     longitude: -113.5832056
     phone: 435-703-7720
 - id:
-    bioguide: N000002
-    govtrack: 400289
-    thomas: '00850'
-  offices:
-  - id: N000002-new_york
-    address: 201 Varick St.
-    suite: Suite 669
-    city: New York
-    state: NY
-    zip: '10014'
-    latitude: 40.7283398
-    longitude: -74.00622109999999
-    phone: 212-367-7350
-- id:
     bioguide: N000015
     govtrack: 400291
     thomas: '00854'
@@ -8859,34 +6799,6 @@
     longitude: -72.58316479999999
     fax: 413-747-0604
     phone: 413-785-0325
-- id:
-    bioguide: N000026
-    govtrack: 456848
-  offices:
-  - id: N000026-fulshear
-    address: 6510 FM 359 S
-    suite: Suite 200
-    city: Fulshear
-    state: TX
-    zip: '77441'
-    latitude: 29.7096314
-    longitude: -95.91853239999999
-    phone: 346-762-6600
-- id:
-    bioguide: N000147
-    govtrack: 400295
-    thomas: '00868'
-  offices:
-  - id: N000147-washington
-    address: 1300 Pennsylvania Ave NW
-    suite: M-1000
-    city: Washington
-    state: DC
-    zip: '20004'
-    latitude: 38.8947157
-    longitude: -77.0302365
-    fax: 202-408-9048
-    phone: 202-408-9041
 - id:
     bioguide: N000188
     govtrack: 412606
@@ -8913,52 +6825,6 @@
     longitude: -75.1265133
     fax: 833-424-0381
     phone: 856-427-7000
-- id:
-    bioguide: N000189
-    govtrack: 412660
-    thomas: '02275'
-  offices:
-  - id: N000189-richland
-    address: 3100 George Washington Way
-    suite: '#130'
-    city: Richland
-    state: WA
-    zip: '99354'
-    latitude: 46.3444932
-    longitude: -119.2718385
-    fax: 509-713-7377
-    phone: 509-713-7374
-  - id: N000189-yakima
-    address: 402 E Yakima Ave
-    suite: Suite 1000
-    city: Yakima
-    state: WA
-    zip: '98901'
-    latitude: 46.6030785
-    longitude: -120.5008956
-    fax: 509-452-3438
-    phone: 509-452-3243
-  - id: N000189-grand_coulee
-    address: PO Box 135
-    city: Grand Coulee
-    state: WA
-    zip: '99133'
-    latitude: 47.9391662
-    longitude: -119.0120921
-    phone: 509-433-7760
-- id:
-    bioguide: N000190
-    govtrack: 412738
-  offices:
-  - id: N000190-rock_hill
-    address: 516 Oakland Ave
-    city: Rock Hill
-    state: SC
-    zip: '29730'
-    latitude: 34.9371173
-    longitude: -81.030071
-    fax: 803-327-4330
-    phone: 803-327-1114
 - id:
     bioguide: N000191
     govtrack: 412761
@@ -8990,35 +6856,6 @@
     longitude: -106.0943464
     phone: 303-335-1045
 - id:
-    bioguide: N000193
-    govtrack: 456898
-  offices:
-  - id: N000193-des_moines
-    address: 400 Locust Street
-    suite: Suite 250
-    city: Des Moines
-    state: IA
-    zip: '50309'
-    latitude: 41.5868055
-    longitude: -93.6227464
-    phone: 515-400-8180
-  - id: N000193-creston
-    address: 208 W Taylor Street
-    city: Creston
-    state: IA
-    zip: '50801'
-    latitude: 41.0485919
-    longitude: -94.3633231
-    phone: 641-220-9093
-  - id: N000193-ottumwa
-    address: 223 East Main Street
-    city: Ottumwa
-    state: IA
-    zip: '52501'
-    latitude: 41.0167539
-    longitude: -92.4106639
-    phone: 641-220-9641
-- id:
     bioguide: O000019
     govtrack: 456801
   offices:
@@ -9031,19 +6868,6 @@
     latitude: 34.4271433
     longitude: -117.3168122
     phone: 760-247-1815
-- id:
-    bioguide: O000086
-    govtrack: 456852
-  offices:
-  - id: O000086-west_jordan
-    address: 9067 S. 1300 W
-    suite: Suite 101
-    city: West Jordan
-    state: UT
-    zip: '84088'
-    latitude: 40.5868426
-    longitude: -111.9268181
-    phone: 801-999-9801
 - id:
     bioguide: O000172
     govtrack: 412804
@@ -9121,20 +6945,6 @@
     longitude: -84.9922596
     fax: 202-228-2346
     phone: 706-780-7053
-- id:
-    bioguide: O000175
-    govtrack: 456939
-  offices:
-  - id: O000175-columbia
-    address: 22 Public Square
-    suite: Suite 5
-    city: Columbia
-    state: TN
-    zip: '38401'
-    latitude: 35.6144036
-    longitude: -87.0342965
-    hours: By appointment
-    phone: 931-777-2140
 - id:
     bioguide: P000034
     govtrack: 400308
@@ -9271,91 +7081,6 @@
     fax: 202-224-0357
     phone: 310-231-4494
 - id:
-    bioguide: P000197
-    govtrack: 400314
-    thomas: '00905'
-  offices:
-  - id: P000197-san_francisco
-    address: 90 7th St.
-    suite: Suite 2-800
-    city: San Francisco
-    state: CA
-    zip: '94103'
-    latitude: 37.7791976
-    longitude: -122.4121784
-    hours: M-F 9-5:30pm
-    phone: 415-556-4862
-- id:
-    bioguide: P000595
-    govtrack: 412305
-    thomas: '01929'
-  offices:
-  - id: P000595-detroit
-    address: 477 Michigan Ave.
-    suite: Suite 1837
-    building: Patrick V. McNamara Federal Building
-    city: Detroit
-    state: MI
-    zip: '48226'
-    latitude: 42.3311478
-    longitude: -83.0532168
-    phone: 313-226-6020
-  - id: P000595-grand_rapids
-    address: 110 Michigan St. NW
-    suite: Suite 720
-    building: Gerald R. Ford Federal Building
-    city: Grand Rapids
-    state: MI
-    zip: '49503'
-    latitude: 42.96997460000001
-    longitude: -85.67097419999999
-    phone: 616-233-9150
-  - id: P000595-lansing
-    address: 124 W. Allegan St.
-    suite: Suite 1400
-    city: Lansing
-    state: MI
-    zip: '48933'
-    latitude: 42.73289279999999
-    longitude: -84.553479
-    phone: 517-377-1508
-  - id: P000595-marquette
-    address: 857 W. Washington St.
-    suite: Suite 308
-    city: Marquette
-    state: MI
-    zip: '49855'
-    latitude: 46.545668
-    longitude: -87.413111
-    phone: 906-226-4554
-  - id: P000595-pontiac
-    address: 51111 Woodward Avenue
-    suite: Suite 725
-    city: Pontiac
-    state: MI
-    zip: '48342'
-    latitude: 42.6338736
-    longitude: -83.29198769999999
-    phone: 248-608-8040
-  - id: P000595-flint
-    address: 416 N Saginaw Street
-    suite: Suite 222
-    city: Flint
-    state: MI
-    zip: '48502'
-    latitude: 43.0198438
-    longitude: -83.6932911
-    phone: 989-754-0112
-  - id: P000595-traverse_city
-    address: 109 E. Front Street
-    suite: 215B
-    city: Traverse City
-    state: MI
-    zip: '49684'
-    latitude: 44.7641777
-    longitude: -85.62335639999999
-    phone: 231-947-7773
-- id:
     bioguide: P000597
     govtrack: 412307
     thomas: '01927'
@@ -9393,39 +7118,6 @@
     latitude: 36.967389
     longitude: -86.408322
     phone: 270-782-8303
-- id:
-    bioguide: P000605
-    govtrack: 412569
-    thomas: '02157'
-  offices:
-  - id: P000605-harrisburg
-    address: 800 Corporate Cir
-    suite: Suite 202
-    city: Harrisburg
-    state: PA
-    zip: 17110-9346
-    latitude: 40.30758
-    longitude: -76.84917
-    hours: 9:00 a.m. - 5:00 p.m., M-F
-    phone: 717-603-4980
-  - id: P000605-mechanicsburg
-    address: 4999 Louise Drive
-    suite: Suite 205
-    city: Mechanicsburg
-    state: PA
-    zip: '17055'
-    latitude: 40.2016496
-    longitude: -76.9591432
-    phone: 717-550-6565
-  - id: P000605-york
-    address: 2501 Catherine Street
-    suite: Suite 11
-    city: York
-    state: PA
-    zip: '17408'
-    latitude: 39.9589971
-    longitude: -76.7859021
-    phone: 717-893-7868
 - id:
     bioguide: P000607
     govtrack: 412585
@@ -9480,33 +7172,6 @@
     longitude: -86.7225137
     fax: 205-968-1294
     phone: 205-968-1290
-- id:
-    bioguide: P000610
-    govtrack: 412659
-    thomas: '02274'
-  offices:
-  - id: P000610-frederiksted
-    address: 60 King St.
-    city: Frederiksted
-    state: VI
-    zip: '00840'
-    latitude: 17.712475
-    longitude: -64.882701
-    fax: 340-778-5111
-    hours: 8:30 - 5pm
-    phone: 340-778-5900
-  - id: P000610-st__thomas
-    address: 9100 Havensight
-    suite: Suite 22
-    building: Port of Sale Mall
-    city: St. Thomas
-    state: VI
-    zip: '00802'
-    latitude: 18.334264
-    longitude: -64.919169
-    fax: 340-774-8033
-    hours: 8:30-5pm
-    phone: 340-774-4408
 - id:
     bioguide: P000613
     govtrack: 412685
@@ -10030,66 +7695,6 @@
     longitude: -80.2478684
     phone: 724-206-4800
 - id:
-    bioguide: R000612
-    govtrack: 412818
-  offices:
-  - id: R000612-gallatin
-    address: 355 N Belvedere Dr
-    suite: Suite 308
-    city: Gallatin
-    state: TN
-    zip: 37066-5466
-    latitude: 36.37974
-    longitude: -86.48063
-    fax: 615-206-8980
-    phone: 615-206-8204
-  - id: R000612-cookeville
-    address: 321 East Spring Street
-    suite: Suite 306
-    city: Cookeville
-    state: TN
-    zip: '38501'
-    latitude: 36.1618073
-    longitude: -85.4996529
-    fax: 615-206-8980
-    phone: 931-854-9430
-- id:
-    bioguide: R000614
-    govtrack: 412826
-  offices:
-  - id: R000614-kerrville
-    address: 125 Lehmann Drive
-    suite: Suite 201
-    city: Kerrville
-    state: TX
-    zip: '78028'
-    latitude: 30.03953229999999
-    longitude: -99.1466098
-    hours: Monday-Friday 8:00AM-12:00PM
-    phone: 830-896-0154
-  - id: R000614-san_antonio
-    address: 16414 San Pedro Ave
-    suite: Suite 817
-    city: San Antonio
-    state: TX
-    zip: '78232'
-    latitude: 29.5913105
-    longitude: -98.47233209999999
-    hours: Monday-Friday 8:00AM-5:00PM
-    fax: 771-200-5819
-    phone: 210-821-5024
-  - id: R000614-austin
-    address: 5900 Southwest Parkway
-    suite: Suite 520
-    building: Bldg 5
-    city: Austin
-    state: TX
-    zip: '78735'
-    latitude: 30.2493698
-    longitude: -97.8479547
-    hours: Monday – Thursday 9 am – 12 pm and by appointment
-    phone: 512-871-5959
-- id:
     bioguide: R000617
     govtrack: 456900
   offices:
@@ -10423,42 +8028,6 @@
     longitude: -74.1967744
     phone: 732-504-0567
 - id:
-    bioguide: S000929
-    govtrack: 456822
-  offices:
-  - id: S000929-noblesville
-    address: 5540 Pebble Village Lane
-    suite: Suite 400
-    city: Noblesville
-    state: IN
-    zip: '46062'
-    latitude: 40.0449369
-    longitude: -86.0762857
-    phone: 317-848-0201
-  - id: S000929-muncie
-    address: 420 S High Street
-    suite: Suite 207
-    city: Muncie
-    state: IN
-    zip: '47305'
-    latitude: 40.1904737
-    longitude: -85.38731829999999
-    phone: 765-639-0671
-- id:
-    bioguide: S001145
-    govtrack: 400360
-    thomas: '01588'
-  offices:
-  - id: S001145-skokie
-    address: 4500 Oakton Street
-    city: Skokie
-    state: IL
-    zip: '60076'
-    latitude: 42.0265216
-    longitude: -87.740444
-    fax: 202-226-6890
-    phone: 773-506-7100
-- id:
     bioguide: S001148
     govtrack: 400376
     thomas: '01590'
@@ -10606,83 +8175,6 @@
     latitude: 29.6913319
     longitude: -90.5520231
     phone: 985-879-2300
-- id:
-    bioguide: S001181
-    govtrack: 412323
-    thomas: '01901'
-  offices:
-  - id: S001181-berlin
-    address: 961 Main St.
-    city: Berlin
-    state: NH
-    zip: '03570'
-    hours: By appointment only
-    latitude: 44.4781896
-    longitude: -71.1708276
-    phone: 603-752-6300
-  - id: S001181-claremont
-    address: 50 Opera House Sq.
-    city: Claremont
-    state: NH
-    zip: '03743'
-    hours: By appointment only
-    latitude: 43.3727196
-    longitude: -72.3373946
-    phone: 603-542-4872
-  - id: S001181-dover
-    address: 340 Central Ave.
-    suite: Suite 205
-    city: Dover
-    state: NH
-    zip: '03820'
-    hours: Mon-Fri 8:30am - 5:00pm
-    latitude: 43.1952108
-    longitude: -70.8748699
-    phone: 603-750-3004
-  - id: S001181-keene
-    address: 12 Gilbo Ave.
-    suite: Suite C
-    city: Keene
-    state: NH
-    zip: '03431'
-    latitude: 42.9323699
-    longitude: -72.2794587
-    phone: 603-358-6604
-  - id: S001181-manchester
-    address: 2 Wall St.
-    suite: Suite 220
-    city: Manchester
-    state: NH
-    zip: '03101'
-    latitude: 42.9940731
-    longitude: -71.46386679999999
-    hours: Mon-Fri 8:30am-5:00pm
-    phone: 603-647-7500
-  - id: S001181-nashua
-    address: 60 Main St.
-    suite: Suite 217
-    city: Nashua
-    state: NH
-    zip: '03060'
-    hours: By appointment only
-    latitude: 42.7633363
-    longitude: -71.4659542
-    phone: 603-883-0196
-- id:
-    bioguide: S001183
-    govtrack: 412399
-    thomas: '01994'
-  offices:
-  - id: S001183-scottsdale
-    address: 14500 N Northsight Blvd
-    suite: Suite 221
-    city: Scottsdale
-    state: AZ
-    zip: 85260-3658
-    latitude: 33.61738
-    longitude: -111.89853
-    fax: 480-946-2446
-    phone: 480-946-2411
 - id:
     bioguide: S001184
     govtrack: 412471
@@ -10875,102 +8367,6 @@
     fax: 417-255-2009
     phone: 417-255-1515
 - id:
-    bioguide: S001196
-    govtrack: 412648
-    thomas: '02263'
-  offices:
-  - id: S001196-herkimer
-    address: ''
-    city: Herkimer
-    state: NY
-    zip: ''
-    phone: 315-219-8005
-  - id: S001196-plattsburgh
-    address: 137 Margaret Street
-    suite: Suite 100
-    city: Plattsburgh
-    state: NY
-    zip: '12901'
-    latitude: 44.6992068
-    longitude: -73.4540509
-    fax: 518-561-2408
-    phone: 518-561-2324
-  - id: S001196-ogdensburg
-    address: 330 Ford Street
-    suite: Suite B8
-    city: Ogdensburg
-    state: NY
-    zip: '13669'
-    latitude: 44.6983667
-    longitude: -75.4920571
-    phone: 315-541-2670
-- id:
-    bioguide: S001198
-    govtrack: 412665
-    thomas: '02290'
-  offices:
-  - id: S001198-anchorage
-    address: 510 L St.
-    suite: Suite 750
-    city: Anchorage
-    state: AK
-    zip: '99501'
-    latitude: 61.2171561
-    longitude: -149.9043364
-    fax: 907-258-9305
-    phone: 907-271-5915
-  - id: S001198-fairbanks
-    address: 101 12th Ave.
-    suite: Suite 328
-    building: Federal Building
-    city: Fairbanks
-    state: AK
-    zip: '99701'
-    latitude: 64.8383052
-    longitude: -147.7082477
-    fax: 907-451-7290
-    phone: 907-456-0261
-  - id: S001198-juneau
-    address: 800 Glacier Ave.
-    suite: Suite 101
-    city: Juneau
-    state: AK
-    zip: '99801'
-    latitude: 58.30033239999999
-    longitude: -134.4205554
-    fax: 907-586-7201
-    phone: 907-205-3767
-  - id: S001198-ketchikan
-    address: 1900 First Ave.
-    suite: Suite 225
-    city: Ketchikan
-    state: AK
-    zip: '99901'
-    latitude: 55.3492023
-    longitude: -131.6673863
-    fax: 907-225-0390
-    phone: 907-225-6880
-  - id: S001198-soldotna
-    address: 44539 Sterling Highway
-    suite: Suite 204
-    city: Soldotna
-    state: AK
-    zip: '99669'
-    latitude: 60.480503
-    longitude: -151.0747996
-    fax: 907-262-4224
-    phone: 907-262-4040
-  - id: S001198-wasilla
-    address: 851 E. Westpoint Dr.
-    suite: Suite 309
-    city: Wasilla
-    state: AK
-    zip: '99654'
-    latitude: 61.5826697
-    longitude: -149.4286826
-    fax: 907-357-9964
-    phone: 907-357-9956
-- id:
     bioguide: S001199
     govtrack: 412722
   offices:
@@ -11046,46 +8442,6 @@
     longitude: -73.62938299999999
     hours: Monday-Friday 9AM-5PM
     phone: 516-861-1070
-- id:
-    bioguide: S001203
-    govtrack: 412742
-  offices:
-  - id: S001203-moorhead
-    address: 819 Center Avenue
-    suite: Suite 2A
-    city: Moorhead
-    state: MN
-    zip: '56560'
-    latitude: 46.8750559
-    longitude: -96.7677958
-    phone: 218-284-8721
-  - id: S001203-duluth
-    address: 515 W 1st Street
-    suite: Suite 104
-    city: Duluth
-    state: MN
-    zip: '55802'
-    latitude: 46.7825302
-    longitude: -92.1069752
-    phone: 218-722-2390
-  - id: S001203-saint_paul
-    address: 60 Plato Blvd. East
-    suite: Suite 220
-    city: Saint Paul
-    state: MN
-    zip: '55107'
-    latitude: 44.93741180000001
-    longitude: -93.0843115
-    phone: 651-221-1016
-  - id: S001203-rochester
-    address: 1202-1/2 7th Street NW
-    suite: Suite 218
-    city: Rochester
-    state: MN
-    zip: '55901'
-    latitude: 44.0309969
-    longitude: -92.4810533
-    phone: 507-218-2003
 - id:
     bioguide: S001205
     govtrack: 412750
@@ -11190,71 +8546,6 @@
     longitude: -92.21649
     phone: 218-481-6396
 - id:
-    bioguide: S001213
-    govtrack: 412836
-  offices:
-  - id: S001213-janesville
-    address: 20 S Main St
-    suite: Suite 10
-    city: Janesville
-    state: WI
-    zip: 53545-3959
-    latitude: 42.68247
-    longitude: -89.02214
-    hours: Tuesday 10:00AM-12:00PM and Thursday 2:00PM-4:00PM
-    phone: 608-752-4050
-  - id: S001213-racine
-    address: 730 Wisconsin Ave
-    suite: Suite 101
-    building: Racine County Courthouse
-    city: Racine
-    state: WI
-    zip: 53403-1238
-    latitude: 42.72521
-    longitude: -87.78431
-    hours: Mondays 9:00AM-11:00AM
-    phone: 262-637-0510
-  - id: S001213-bristol
-    address: 19600 75th Street
-    suite: Room 177
-    city: Bristol
-    state: WI
-    zip: '53104'
-    latitude: 42.5698345
-    longitude: -88.0445211
-    hours: Tuesday 10:00AM-12:00PM
-    phone: 262-654-1901
-  - id: S001213-elkhorn
-    address: 101 N. Wisconsin Street
-    building: Matheson Memorial Library, Mary Bray Room
-    city: Elkhorn
-    state: WI
-    zip: '53121'
-    latitude: 42.6738586
-    longitude: -88.54314939999999
-    hours: Thursday 9:00AM-11:00AM
-    phone: 262-654-1901
-  - id: S001213-st_francis
-    address: 3400 E Howard Avenue
-    building: St Francis Civic Center
-    city: St Francis
-    state: WI
-    zip: '53235'
-    latitude: 42.974132
-    longitude: -87.86497020000002
-    hours: Wednesday 2:00PM-4:00PM
-    phone: 414-285-2120
-  - id: S001213-beloit
-    address: 100 State St
-    building: Beloit City Hall Conference Room
-    city: Beloit
-    state: WI
-    zip: '53511'
-    latitude: 42.4975499
-    longitude: -89.036943
-    hours: Wednesday 9:00AM-11:00AM
-    phone: 608-752-4050
-- id:
     bioguide: S001214
     govtrack: 412766
   offices:
@@ -11286,19 +8577,6 @@
     latitude: 27.0994321
     longitude: -82.4506787
     phone: 941-499-3214
-- id:
-    bioguide: S001215
-    govtrack: 412786
-  offices:
-  - id: S001215-farmington_hills
-    address: 30500 Northwestern Highway
-    suite: Suite 525
-    city: Farmington Hills
-    state: MI
-    zip: '48334'
-    latitude: 42.511916
-    longitude: -83.328995
-    phone: 734-853-3040
 - id:
     bioguide: S001216
     govtrack: 412835
@@ -11604,19 +8882,6 @@
     longitude: -89.5249041
     phone: 573-388-8340
 - id:
-    bioguide: T000165
-    govtrack: 456791
-  offices:
-  - id: T000165-wausau
-    address: 2620 Stewart Avenue
-    suite: Suite 312
-    city: Wausau
-    state: WI
-    zip: '54401'
-    latitude: 44.9578237
-    longitude: -89.6696096
-    phone: 715-298-9344
-- id:
     bioguide: T000193
     govtrack: 400402
     thomas: '01151'
@@ -11707,107 +8972,6 @@
     latitude: 45.4594435
     longitude: -98.484814
     phone: 605-225-8823
-- id:
-    bioguide: T000278
-    govtrack: 456796
-  offices:
-  - id: T000278-mobile
-    address: 41 West I-65, Service Rd. N.
-    suite: Suite 2300-A
-    building: 3BB&T Centre
-    city: Mobile
-    state: AL
-    zip: '36608'
-    latitude: 30.6907305
-    longitude: -88.1267633
-    phone: 251-308-7233
-  - id: T000278-huntsville
-    address: 2101 Clinton Ave. W.
-    suite: Suite 300
-    city: Huntsville
-    state: AL
-    zip: '35805'
-    latitude: 34.7242159
-    longitude: -86.6004564
-    phone: 256-692-7500
-  - id: T000278-birmingham
-    address: 3000 Riverchase Galleria
-    suite: Suite 915
-    city: Birmingham
-    state: AL
-    zip: '35244'
-    latitude: 33.3791722
-    longitude: -86.8095826
-    phone: 205-760-7307
-  - id: T000278-montgomery
-    address: One Church St.
-    suite: Suite 500-B
-    building: Frank M Johnson Jr. Annex
-    city: Montgomery
-    state: AL
-    zip: '36104'
-    latitude: 32.3751125
-    longitude: -86.3095945
-    phone: 334-523-7424
-  - id: T000278-dothan
-    address: 100 West Troy St.
-    city: Dothan
-    state: AL
-    zip: '36303'
-    latitude: 31.2254034
-    longitude: -85.3925516
-    phone: 334-547-7441
-- id:
-    bioguide: T000460
-    govtrack: 400403
-    thomas: '01593'
-  offices:
-  - id: T000460-napa
-    address: 2721 Napa Valley Corporate Dr.
-    city: Napa
-    state: CA
-    zip: '94558'
-    latitude: 38.2491248
-    longitude: -122.2743897
-    fax: 707-251-9800
-    hours: M-F 9-5:30pm
-    phone: 707-226-9898
-  - id: T000460-santa_rosa
-    address: 2300 County Center Dr.
-    suite: Suite A100
-    city: Santa Rosa
-    state: CA
-    zip: '95403'
-    latitude: 38.4620056
-    longitude: -122.7253838
-    fax: 707-542-2745
-    hours: Mon-Fri 9am-5:30pm
-    phone: 707-542-7182
-  - id: T000460-woodland
-    address: 622 Main Street
-    suite: Suite 106
-    city: Woodland
-    state: CA
-    zip: '95695'
-    latitude: 38.677187
-    longitude: -121.7723437
-    hours: Mon-Fri 9am-5:30pm
-    phone: 530-753-5301
-- id:
-    bioguide: T000463
-    govtrack: 400411
-    thomas: '01741'
-  offices:
-  - id: T000463-dayton
-    address: 120 W. 3rd St.
-    suite: Suite 305
-    city: Dayton
-    state: OH
-    zip: '45402'
-    latitude: 39.7586771
-    longitude: -84.19453349999999
-    fax: 937-225-2752
-    phone: 937-225-2843
 - id:
     bioguide: T000467
     govtrack: 412317
@@ -11904,63 +9068,6 @@
     longitude: -117.5807122
     fax: 909-941-1362
     phone: 909-481-6474
-- id:
-    bioguide: T000476
-    govtrack: 412668
-    thomas: '02291'
-  offices:
-  - id: T000476-greenville
-    address: 1694 E. Arlington Blvd.
-    suite: Suite B
-    city: Greenville
-    state: NC
-    zip: '27858'
-    latitude: 35.5709032
-    longitude: -77.3592441
-    fax: 252-329-0290
-    hours: By appointment only.
-    phone: 252-329-0371
-  - id: T000476-hendersonville
-    address: 1 Historic Courthouse Square
-    suite: Suite 112
-    city: Hendersonville
-    state: NC
-    zip: '28792'
-    latitude: 35.314451
-    longitude: -82.460467
-    fax: 828-693-9724
-    hours: By appointment only.
-    phone: 828-693-8750
-  - id: T000476-raleigh
-    address: 310 New Bern Ave.
-    suite: Suite 122
-    city: Raleigh
-    state: NC
-    zip: '27601'
-    latitude: 35.7799621
-    longitude: -78.63388100000002
-    fax: 919-856-4053
-    phone: 919-856-4630
-  - id: T000476-greensboro
-    address: 3200 Northline Avenue
-    suite: Suite 150
-    city: Greensboro
-    state: NC
-    zip: '27408'
-    latitude: 36.0882694
-    longitude: -79.8338569
-    fax: 336-885-0692
-    phone: 336-885-0685
-  - id: T000476-charlotte
-    address: 10150 Mallard Creek Rd
-    suite: Suite 508
-    city: Charlotte
-    state: NC
-    zip: '28262'
-    latitude: 35.338681
-    longitude: -80.7687152
-    fax: 704-509-9162
-    phone: 704-509-9087
 - id:
     bioguide: T000478
     govtrack: 412720
@@ -12086,21 +9193,6 @@
     longitude: -157.8608441
     phone: 808-746-6220
 - id:
-    bioguide: T000488
-    govtrack: 456908
-  offices:
-  - id: T000488-detroit
-    address: 400 Monroe Street
-    suite: Suite 420
-    building: Suite 420
-    city: Detroit
-    state: MI
-    zip: '48226'
-    latitude: 42.3344719
-    longitude: -83.04325639999999
-    fax: 313-731-1843
-    phone: 313-880-2400
-- id:
     bioguide: U000040
     govtrack: 412776
   offices:
@@ -12114,26 +9206,6 @@
     latitude: 41.5266797
     longitude: -88.08133579999999
     phone: 630-549-2190
-- id:
-    bioguide: V000081
-    govtrack: 400416
-    thomas: '01184'
-  offices:
-  - id: V000081-brooklyn
-    address: 266 Broadway
-    suite: Suite 201
-    city: Brooklyn
-    state: NY
-    zip: '11211'
-    latitude: 40.7085893
-    longitude: -73.9592284
-    phone: 718-599-3658
-  - id: V000081-sunnyside
-    address: 39-16 47th Avenue
-    city: Sunnyside
-    state: NY
-    zip: '11104'
-    phone: 718-340-6244
 - id:
     bioguide: V000128
     govtrack: 400415
@@ -12195,30 +9267,6 @@
     longitude: -76.83685
     phone: 301-322-6560
 - id:
-    bioguide: V000129
-    govtrack: 412515
-    thomas: '02105'
-  offices:
-  - id: V000129-hanford
-    address: 107 South Douty Street
-    city: Hanford
-    state: CA
-    zip: '93230'
-    latitude: 36.3244357
-    longitude: -119.6450215
-    fax: 559-584-3564
-    phone: 559-460-6070
-  - id: V000129-bakersfield
-    address: 2700 M Street
-    suite: 250B
-    city: Bakersfield
-    state: CA
-    zip: '93301'
-    latitude: 35.3836466
-    longitude: -119.0145721
-    fax: 833-284-9090
-    phone: 661-864-7736
-- id:
     bioguide: V000130
     govtrack: 412522
     thomas: '02112'
@@ -12234,47 +9282,6 @@
     fax: 619-422-7290
     hours: 9:00am-5:00pm (PT), Weekdays
     phone: 619-422-5963
-- id:
-    bioguide: V000131
-    govtrack: 412579
-    thomas: '02166'
-  offices:
-  - id: V000131-dallas
-    address: 1881 Sylvan Ave.
-    suite: Suite 108
-    building: JP Morgan Chase Building
-    city: Dallas
-    state: TX
-    zip: '75208'
-    latitude: 32.7687234
-    longitude: -96.8364642
-    fax: 214-741-2026
-    hours: Monday-Friday, 8:30am-5:30pm
-    phone: 214-741-1387
-  - id: V000131-fort_worth
-    address: 6707 Brentwood Stair Rd.
-    suite: Suite 200
-    city: Fort Worth
-    state: TX
-    zip: '76112'
-    latitude: 32.7547849
-    longitude: -97.21394939999999
-    fax: 817-920-9324
-    hours: M-F 8:30AM-5:30PM
-    phone: 817-920-9086
-- id:
-    bioguide: V000133
-    govtrack: 412796
-  offices:
-  - id: V000133-northfield
-    address: 1001 Tilton Road
-    suite: Suite 101
-    city: Northfield
-    state: NJ
-    zip: '08225'
-    latitude: 39.37807069999999
-    longitude: -74.5547299
-    phone: 609-625-5008
 - id:
     bioguide: V000134
     govtrack: 456850
@@ -12300,28 +9307,6 @@
     hours: By appointment only
     fax: 771-200-5833
     phone: 972-966-5500
-- id:
-    bioguide: V000135
-    govtrack: 456950
-  offices:
-  - id: V000135-la_crosse
-    address: 210 7th St S
-    suite: Suite 204
-    city: La Crosse
-    state: WI
-    zip: '54601'
-    latitude: 43.8093946
-    longitude: -91.2472178
-    phone: 608-782-2558
-  - id: V000135-eau_claire
-    address: 404 S Barstow St
-    suite: Suite 2
-    city: Eau Claire
-    state: WI
-    zip: '54701'
-    latitude: 44.8098191
-    longitude: -91.4988577
-    phone: 715-831-9214
 - id:
     bioguide: V000136
     govtrack: 456919
@@ -12603,30 +9588,6 @@
     fax: 401-453-5085
     phone: 401-453-5294
 - id:
-    bioguide: W000804
-    govtrack: 412255
-    thomas: '01886'
-  offices:
-  - id: W000804-glen_allen
-    address: 4201 Dominion Blvd
-    suite: Suite 110
-    city: Glen Allen
-    state: VA
-    zip: '23060'
-    latitude: 37.6519838
-    longitude: -77.5841094
-    fax: 804-270-4643
-    phone: 804-401-4120
-  - id: W000804-yorktown
-    address: 307 Main Street
-    city: Yorktown
-    state: VA
-    zip: '23690'
-    latitude: 37.2356783
-    longitude: -76.50854819999999
-    fax: 757-898-2859
-    phone: 757-527-6270
-- id:
     bioguide: W000805
     govtrack: 412321
     thomas: '01897'
@@ -12677,75 +9638,6 @@
     longitude: -77.2266338
     phone: 703-442-0670
 - id:
-    bioguide: W000806
-    govtrack: 412410
-    thomas: '02002'
-  offices:
-  - id: W000806-the_villages
-    address: 8015 E County Rd 466
-    suite: Suite B
-    city: The Villages
-    state: FL
-    zip: '32162'
-    latitude: 28.9188822
-    longitude: -81.970805
-    fax: 352-241-9220
-    hours: Monday 9:00am-5:00pm and by appointment
-    phone: 352-383-3552
-  - id: W000806-clermont
-    address: 1200 Oakley Seaver Drive
-    suite: Suite 203
-    city: Clermont
-    state: FL
-    zip: '34711'
-    latitude: 28.5486846
-    longitude: -81.72857239999999
-    hours: 8:30AM - 5:00PM
-    fax: 352-241-9220
-    phone: 352-241-9220
-- id:
-    bioguide: W000808
-    govtrack: 412412
-    thomas: '02004'
-  offices:
-  - id: W000808-west_park
-    address: 1965 South State Road 7
-    building: West Park City Hall
-    city: West Park
-    state: FL
-    zip: '33023'
-    latitude: 25.993095
-    longitude: -80.2038997
-    phone: 954-989-2688
-  - id: W000808-miami_beach
-    address: 1700 Convention Center Drive
-    suite: First Floor Suite
-    city: Miami Beach
-    state: FL
-    zip: '33139'
-    latitude: 25.7928055
-    longitude: -80.13535759999999
-    hours: Tuesday 10 AM to 4 PM or by appointment
-    phone: 305-673-7000
-  - id: W000808-miami_gardens
-    address: 18425 NW 2nd Avenue
-    city: Miami Gardens
-    state: FL
-    zip: '33169'
-    latitude: 25.943743
-    longitude: -80.2049139
-    phone: 305-690-5905
-  - id: W000808-north_miami
-    address: 1600 NE 126th Street
-    building: Scott Galvin Community Center
-    city: North Miami
-    state: FL
-    zip: '33181'
-    latitude: 25.8921724
-    longitude: -80.1654456
-    hours: By appointment
-    phone: 305-690-5905
-- id:
     bioguide: W000809
     govtrack: 412402
     thomas: '01991'
@@ -12772,30 +9664,6 @@
     hours: 8:00 AM - 5:00 PM Central
     fax: 479-464-0063
     phone: 479-464-0446
-- id:
-    bioguide: W000812
-    govtrack: 412548
-    thomas: '02137'
-  offices:
-  - id: W000812-ballwin
-    address: 301 Sovereign Ct.
-    suite: Suite 201
-    city: Ballwin
-    state: MO
-    zip: '63011'
-    latitude: 38.5980031
-    longitude: -90.4902674
-    fax: 636-779-5449
-    hours: Mon-Fri 9am-5pm
-    phone: 636-779-5449
-  - id: W000812-washington
-    address: 516 Jefferson St.
-    city: Washington
-    state: MO
-    zip: '63090'
-    latitude: 38.5560408
-    longitude: -91.0132402
-    phone: 636-231-1001
 - id:
     bioguide: W000814
     govtrack: 412574
@@ -12924,21 +9792,6 @@
     longitude: -93.1257351
     phone: 501-609-9796
 - id:
-    bioguide: W000822
-    govtrack: 412644
-    thomas: '02259'
-  offices:
-  - id: W000822-ewing
-    address: 850 Bear Tavern Rd.
-    suite: Suite 201
-    city: Ewing
-    state: NJ
-    zip: '08628'
-    latitude: 40.2793143
-    longitude: -74.8302945
-    fax: 609-883-2093
-    phone: 609-883-0026
-- id:
     bioguide: Y000064
     govtrack: 412428
     thomas: '02019'
@@ -13003,37 +9856,6 @@
     longitude: -86.21522
     hours: Thursday 8:30AM-5:00PM
     phone: 574-223-4373
-- id:
-    bioguide: Z000018
-    govtrack: 412640
-    thomas: '02254'
-  offices:
-  - id: Z000018-bozeman
-    address: 601 Nikles Drive
-    suite: '#5'
-    city: Bozeman
-    state: MT
-    zip: '59715'
-    latitude: 45.6984566
-    longitude: -111.0438878
-    phone: 406-602-6030
-  - id: Z000018-missoula
-    address: 2901 W. Broadway Street
-    suite: Suite 200
-    city: Missoula
-    state: MT
-    zip: '59808'
-    latitude: 46.89120440000001
-    longitude: -114.0311451
-    phone: 406-317-0276
-  - id: Z000018-kalispell
-    address: 923 South Main
-    city: Kalispell
-    state: MT
-    zip: '59901'
-    latitude: 48.1894932
-    longitude: -114.3100105
-    phone: 406-317-0277
 - id:
     bioguide: S001150
     govtrack: 400361
@@ -13116,36 +9938,6 @@
     latitude: 44.4309939
     longitude: -88.1188593
     phone: 920-301-4500
-- id:
-    bioguide: F000110
-    govtrack: 404067
-    thomas: '00379'
-  offices:
-  - id: F000110-baton_rouge
-    address: 700 North 10th St
-    suite: Fourth Floor
-    city: Baton Rouge
-    state: LA
-    zip: '70802'
-    latitude: 30.4539029
-    longitude: -91.1798148
-    phone: 225-952-1965
-  - id: F000110-shreveport
-    address: 610 Texas St
-    suite: 4th Floor, Suites 12-13
-    city: Shreveport
-    state: LA
-    zip: '71101'
-    latitude: 32.5121123
-    longitude: -93.7538729
-  - id: F000110-opelousas
-    address: 1310 S Union St.
-    suite: Suite 4
-    city: Opelousas
-    state: LA
-    zip: '70570'
-    latitude: 30.5211583
-    longitude: -92.0853277
 - id:
     bioguide: S001188
     govtrack: 412392
@@ -13543,42 +10335,6 @@
     longitude: -107.8825699
     phone: 970-317-6167
 - id:
-    bioguide: C001137
-    govtrack: 456983
-  offices:
-  - id: C001137-colorado_springs
-    address: 455 E. Pikes Peak Ave
-    suite: Suite 103
-    city: Colorado Springs
-    state: CO
-    zip: '80903'
-    latitude: 38.8331492
-    longitude: -104.8185745
-    phone: 719-520-0055
-- id:
-    bioguide: E000300
-    govtrack: 456984
-  offices:
-  - id: E000300-greeley
-    address: 3400 West 16th St
-    suite: Suite C
-    building: Building 1S
-    city: Greeley
-    state: CO
-    zip: '80634'
-    latitude: 40.4140011
-    longitude: -104.7370945
-    phone: 970-324-2567
-  - id: E000300-northglenn
-    address: 10701 Melody Dr
-    suite: Suite 500
-    city: Northglenn
-    state: CO
-    zip: '80234'
-    latitude: 39.8917967
-    longitude: -104.9967228
-    phone: 303-723-6560
-- id:
     bioguide: M001238
     govtrack: 456985
   offices:
@@ -13735,19 +10491,6 @@
     phone: 301-926-0300
     fax: 771-200-5671
 - id:
-    bioguide: B001321
-    govtrack: 456994
-  offices:
-  - id: B001321-lansing
-    address: 328 W Ottawa St
-    suite: Suite A
-    city: Lansing
-    state: MI
-    zip: '48933'
-    latitude: 42.734795
-    longitude: -84.5593138
-    phone: 517-993-0510
-- id:
     bioguide: M001237
     govtrack: 456995
   offices:
@@ -13828,18 +10571,6 @@
     longitude: -112.0388975
     phone: 406-502-1435
 - id:
-    bioguide: M001240
-    govtrack: 457001
-  offices:
-  - id: M001240-lexington
-    address: 30 E. 1st Ave
-    city: Lexington
-    state: NC
-    zip: '27292'
-    latitude: 35.8230105
-    longitude: -80.25303939999999
-    phone: 336-333-5005
-- id:
     bioguide: H001102
     govtrack: 457002
   offices:
@@ -13864,32 +10595,6 @@
     latitude: 35.7433714
     longitude: -81.3691639
     phone: 828-327-6100
-- id:
-    bioguide: K000405
-    govtrack: 457004
-  offices:
-  - id: K000405-garner
-    address: 12450 Cleveland Road
-    suite: '203'
-    city: Garner
-    state: NC
-    zip: '27529'
-    latitude: 35.6025316
-    longitude: -78.5694802
-    phone: 984-275-6150
-    fax: 984-275-6150
-- id:
-    bioguide: M001236
-    govtrack: 457005
-  offices:
-  - id: M001236-gastonia
-    address: 128 West Main Ave
-    city: Gastonia
-    state: NC
-    zip: '28052'
-    latitude: 35.2640869
-    longitude: -81.1851624
-    phone: 980-460-8110
 - id:
     bioguide: F000482
     govtrack: 457006
@@ -14095,87 +10800,6 @@
     longitude: -122.6085455
     phone: 503-387-8651
 - id:
-    bioguide: M001230
-    govtrack: 457017
-  offices:
-  - id: M001230-allentown
-    address: 1125 S Cedar Crest Blvd
-    suite: Suite 109 (Bottom Floor)
-    city: Allentown
-    state: PA
-    zip: '18103'
-    latitude: 40.5721453
-    longitude: -75.5190832
-    phone: 484-781-6000
-  - id: M001230-allentown-1
-    address: 840 W Hamilton St.
-    suite: Suite 201
-    city: Allentown
-    state: PA
-    zip: '18101'
-    latitude: 40.6010829
-    longitude: -75.4775753
-    hours: By appointment only
-    phone: 484-781-6932
-  - id: M001230-lehighton
-    address: 1163 Interchange Rd
-    suite: Suite C
-    city: Lehighton
-    state: PA
-    zip: '18235'
-    latitude: 40.8376345
-    longitude: -75.683307
-    phone: 570-807-0333
-  - id: M001230-bethlehem
-    address: 2151 Emrick Blvd.
-    suite: Suite 204
-    city: Bethlehem
-    state: PA
-    zip: '18020'
-    latitude: 40.6523751
-    longitude: -75.2919521
-- id:
-    bioguide: B001327
-    govtrack: 457018
-  offices:
-  - id: B001327-scotrun
-    address: 2398 Rt 611
-    suite: Suite 101
-    city: Scotrun
-    state: PA
-    zip: '18355'
-    latitude: 41.0665242
-    longitude: -75.3225594
-    phone: 570-534-6220
-  - id: B001327-forty_fort
-    address: 900 Rutter Ave
-    suite: 1st Floor, Suite C
-    building: Bldg. B
-    city: Forty-Fort
-    state: PA
-    zip: '18704'
-    latitude: 41.2734359
-    longitude: -75.88007
-    phone: 570-763-6120
-  - id: B001327-hazleton
-    address: 145 E Broad St
-    suite: Suite 3
-    city: Hazleton
-    state: PA
-    zip: '18201'
-    latitude: 40.9535392
-    longitude: -75.9736572
-    phone: 570-710-6830
-  - id: B001327-scranton
-    address: 116 North Washington Ave
-    suite: Suite 101
-    city: Scranton
-    state: PA
-    zip: '18503'
-    latitude: 41.407234
-    longitude: -75.6668696
-    phone: 570-906-6850
-- id:
     bioguide: B001325
     govtrack: 457020
   offices:
@@ -14213,21 +10837,6 @@
     latitude: 33.0396003
     longitude: -97.0539537
     phone: 972-966-5454
-- id:
-    bioguide: J000310
-    govtrack: 457024
-  offices:
-  - id: J000310-richardson
-    address: 100 N Central Expy
-    suite: Suite 602
-    building: Chase Bank Building
-    city: Richardson
-    state: TX
-    zip: '75080'
-    latitude: 32.9511883
-    longitude: -96.7360106
-    hours: By appointment only
-    phone: 972-972-7949
 - id:
     bioguide: K000403
     govtrack: 457025
