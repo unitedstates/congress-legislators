@@ -92,7 +92,7 @@ else:
 
 
 def congress_from_legislative_year(year):
-  return ((year + 1) / 2) - 894
+  return ((year + 1) // 2) - 894
 
 def legislative_year(date=None):
   if not date:
