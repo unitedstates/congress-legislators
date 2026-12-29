@@ -33891,6 +33891,7 @@
     votesmart: 33448
     fec:
     - H2IL08088
+    - H6IL08329
     wikipedia: Melissa Bean
     house_history: 10405
     icpsr: 20509
@@ -33901,6 +33902,7 @@
     first: Melissa
     middle: L.
     last: Bean
+    official_full: Melissa L. Bean
   bio:
     birthday: '1962-01-22'
     gender: F
@@ -33951,6 +33953,7 @@
     first: Hilda
     middle: L.
     last: Solis
+    official_full: Hilda L. Solis
   bio:
     birthday: '1957-10-20'
     gender: F
@@ -34192,6 +34195,7 @@
     bioguide: P000619
     fec:
     - H2AK01158
+    - S6AK00276
     govtrack: 456870
     opensecrets: N00050780
     wikipedia: Mary Peltola
@@ -34238,7 +34242,13 @@
     party: Democrat
 - id:
     bioguide: S001238
+    fec:
+    - H4AZ01194
     govtrack: 457047
+    wikipedia: Amish Shah
+    wikidata: Q60736979
+    ballotpedia: Amish Shah
+    google_entity_id: kg:/g/11h32y4sl2
   name:
     first: Amish
     last: Shah
@@ -34254,13 +34264,21 @@
     party: Democrat
 - id:
     bioguide: L000616
+    fec:
+    - H6AZ05265
+    - S4AZ00188
     govtrack: 457048
+    wikipedia: Mark Lamb (sheriff)
+    wikidata: Q96460391
+    ballotpedia: Mark Lamb
+    google_entity_id: kg:/g/11j9cvygs9
   name:
     first: Mark
     last: Lamb
     official_full: Mark Lamb
   bio:
     gender: M
+    birthday: '1972-07-14'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34270,7 +34288,12 @@
     party: Republican
 - id:
     bioguide: M001247
+    fec:
+    - H6AZ06099
     govtrack: 457049
+    wikipedia: JoAnna Mendoza
+    wikidata: Q141993947
+    ballotpedia: JoAnna Mendoza
   name:
     first: JoAnna
     last: Mendoza
@@ -34286,13 +34309,19 @@
     party: Democrat
 - id:
     bioguide: M001254
+    fec:
+    - H6CA01269
     govtrack: 457050
+    wikipedia: Mike McGuire (politician)
+    wikidata: Q19662567
+    ballotpedia: Mike McGuire
   name:
     first: Mike
     last: McGuire
     official_full: Mike McGuire
   bio:
     gender: M
+    birthday: '1979-07-07'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34302,13 +34331,19 @@
     party: Democrat
 - id:
     bioguide: J000315
+    fec:
+    - H6CA04222
     govtrack: 457051
+    wikipedia: Eric Jones (American politician)
+    wikidata: Q142154239
+    votesmart: 236066
   name:
     first: Eric
     last: Jones
     official_full: Eric Jones
   bio:
     gender: M
+    birthday: '1990-11-09'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34318,7 +34353,11 @@
     party: Democrat
 - id:
     bioguide: P000624
+    fec:
+    - H6CA03158
     govtrack: 457052
+    wikipedia: Richard Pan
+    wikidata: Q7328265
   name:
     first: Richard
     middle: J.
@@ -34326,6 +34365,7 @@
     official_full: Richard J. Pan
   bio:
     gender: M
+    birthday: '1965-10-28'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34335,13 +34375,20 @@
     party: Democrat
 - id:
     bioguide: W000834
+    fec:
+    - H8CA11116
     govtrack: 457053
+    wikipedia: Scott Wiener
+    wikidata: Q7437504
+    votesmart: 129655
+    ballotpedia: Scott Wiener
   name:
     first: Scott
     last: Wiener
     official_full: Scott Wiener
   bio:
     gender: M
+    birthday: '1970-05-11'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34351,13 +34398,19 @@
     party: Democrat
 - id:
     bioguide: V000140
+    fec:
+    - H6CA22190
     govtrack: 457054
+    wikipedia: Randy Villegas
+    wikidata: Q139551327
+    ballotpedia: Randy Villegas (California)
   name:
     first: Randy
     last: Villegas
     official_full: Randy Villegas
   bio:
     gender: M
+    birthday: '1994-11-12'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34367,7 +34420,12 @@
     party: Democrat
 - id:
     bioguide: I000059
+    fec:
+    - H6CA26266
     govtrack: 457055
+    wikipedia: Jacqui Irwin
+    wikidata: Q18687938
+    ballotpedia: Jacqui Irwin
   name:
     first: Jacqui
     middle: V.
@@ -34375,6 +34433,7 @@
     official_full: Jacqui V. Irwin
   bio:
     gender: F
+    birthday: '1962-01-03'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34384,7 +34443,13 @@
     party: Democrat
 - id:
     bioguide: G000617
+    fec:
+    - H6CA34286
     govtrack: 457056
+    wikipedia: Angela Gonzales-Torres
+    wikidata: Q141322192
+    ballotpedia: Angela Gonzales-Torres
+    google_entity_id: kg:/g/11mcnpv946
   name:
     first: Angela
     last: Gonzales-Torres
@@ -34400,13 +34465,20 @@
     party: Democrat
 - id:
     bioguide: V000142
+    fec:
+    - H6CA48310
     govtrack: 457057
+    wikipedia: Marni von Wilpert
+    wikidata: Q104165719
+    ballotpedia: Marni von Wilpert
+    google_entity_id: kg:/g/11f0w8t47w
   name:
     first: Marni
     last: von Wilpert
     official_full: Marni von Wilpert
   bio:
     gender: F
+    birthday: '1982-12-27'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34416,7 +34488,13 @@
     party: Democrat
 - id:
     bioguide: K000410
+    fec:
+    - H6CO01273
     govtrack: 457058
+    wikipedia: Melat Kiros
+    wikidata: Q140389773
+    ballotpedia: Melat Kiros
+    google_entity_id: kg:/g/11yfncdnr2
   name:
     first: Melat
     last: Kiros
@@ -34432,13 +34510,19 @@
     party: Democrat
 - id:
     bioguide: L000615
+    fec:
+    - H6CO04202
     govtrack: 457059
+    wikipedia: Eileen Laubacher
+    wikidata: Q58822141
+    ballotpedia: Eileen Laubacher
   name:
     first: Eileen
     last: Laubacher
     official_full: Eileen Laubacher
   bio:
     gender: F
+    birthday: '1968-07-16'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34448,13 +34532,19 @@
     party: Democrat
 - id:
     bioguide: K000409
+    fec:
+    - H6CO05324
     govtrack: 457060
+    wikipedia: Jessica Killin
+    wikidata: Q142075974
+    ballotpedia: Jessica Killin
   name:
     first: Jessica
     last: Killin
     official_full: Jessica Killin
   bio:
     gender: F
+    birthday: '1973-07-28'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34464,13 +34554,19 @@
     party: Democrat
 - id:
     bioguide: R000623
+    fec:
+    - H6CO08013
     govtrack: 457061
+    wikipedia: Manny Rutinel
+    wikidata: Q122958684
+    google_entity_id: kg:/g/11gbhd3__y
   name:
     first: Manny
     last: Rutinel
     official_full: Manny Rutinel
   bio:
     gender: M
+    birthday: '1994-12-20'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34480,13 +34576,19 @@
     party: Democrat
 - id:
     bioguide: B001334
+    fec:
+    - H6CT01206
     govtrack: 457062
+    wikipedia: Luke Bronin
+    wikidata: Q21572863
+    google_entity_id: kg:/g/11bwn34dyt
   name:
     first: Luke
     last: Bronin
     official_full: Luke Bronin
   bio:
     gender: M
+    birthday: '1979-06-30'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34496,7 +34598,12 @@
     party: Democrat
 - id:
     bioguide: W000835
+    fec:
+    - H6DC01079
     govtrack: 457063
+    wikipedia: Robert White (Washington, D.C., politician)
+    wikidata: Q25190359
+    google_entity_id: kg:/g/11bzx61f7x
   name:
     first: Robert
     last: White
@@ -34504,6 +34611,7 @@
     official_full: Robert White, Jr.
   bio:
     gender: M
+    birthday: '1982-02-12'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34513,7 +34621,13 @@
     party: Democrat
 - id:
     bioguide: R000624
+    fec:
+    - H6FL02331
     govtrack: 457064
+    wikipedia: Austin Rogers (politician)
+    wikidata: Q142089183
+    votesmart: 240553
+    ballotpedia: Austin Rogers
   name:
     first: Austin
     middle: J.
@@ -34530,13 +34644,18 @@
     party: Republican
 - id:
     bioguide: E000302
+    fec:
+    - H6FL07231
     govtrack: 457065
+    wikipedia: Ryan Elijah
+    wikidata: Q142082955
   name:
     first: Ryan
     last: Elijah
     official_full: Ryan Elijah
   bio:
     gender: M
+    birthday: '1971-11-08'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34546,13 +34665,18 @@
     party: Republican
 - id:
     bioguide: S001233
+    fec:
+    - H6FL11332
     govtrack: 457066
+    wikipedia: Joe Strada
+    wikidata: Q141995234
   name:
     first: Joe
     last: Strada
     official_full: Joe Strada
   bio:
     gender: M
+    birthday: '1963-01-08'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34562,13 +34686,18 @@
     party: Republican
 - id:
     bioguide: G000612
+    fec:
+    - H6FL16141
     govtrack: 457067
+    wikipedia: Sydney Gruters
+    wikidata: Q141995244
   name:
     first: Sydney
     last: Gruters
     official_full: Sydney Gruters
   bio:
     gender: F
+    birthday: '1981-09-27'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34578,13 +34707,18 @@
     party: Republican
 - id:
     bioguide: S001234
+    fec:
+    - H6FL19137
     govtrack: 457068
+    wikipedia: Jim Schwartzel
+    wikidata: Q141990142
   name:
     first: Jim
     last: Schwartzel
     official_full: Jim Schwartzel
   bio:
     gender: M
+    birthday: '1976-04-23'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34594,7 +34728,14 @@
     party: Republican
 - id:
     bioguide: D000637
+    fec:
+    - H6FL21059
     govtrack: 457069
+    wikipedia: Pia Dandiya
+    wikidata: Q136163054
+    votesmart: 240796
+    ballotpedia: Pia Dandiya
+    google_entity_id: kg:/g/11ydms6s7w
   name:
     first: Pia
     middle: P.
@@ -34602,6 +34743,7 @@
     official_full: Pia P. Dandiya
   bio:
     gender: F
+    birthday: '1987-05-12'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34611,7 +34753,12 @@
     party: Democrat
 - id:
     bioguide: G000614
+    fec:
+    - H6FL24095
     govtrack: 457070
+    wikipedia: Oliver Gilbert
+    wikidata: Q104520524
+    google_entity_id: kg:/g/11c32fxg3k
   name:
     first: Oliver
     middle: G.
@@ -34620,6 +34767,7 @@
     official_full: Oliver G. Gilbert III
   bio:
     gender: M
+    birthday: '1972-08-15'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34629,7 +34777,11 @@
     party: Democrat
 - id:
     bioguide: K000406
+    fec:
+    - H6GA01109
     govtrack: 457071
+    wikipedia: Jim Kingston
+    wikidata: Q142033778
   name:
     first: Jim
     last: Kingston
@@ -34645,13 +34797,20 @@
     party: Republican
 - id:
     bioguide: G000611
+    fec:
+    - H6GA10175
     govtrack: 457072
+    wikipedia: Houston Gaines
+    wikidata: Q104433053
+    ballotpedia: Houston Gaines
+    google_entity_id: kg:/g/11dxpjm9c4
   name:
     first: Houston
     last: Gaines
     official_full: Houston Gaines
   bio:
     gender: M
+    birthday: '1995-01-11'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34661,7 +34820,11 @@
     party: Republican
 - id:
     bioguide: C001138
+    fec:
+    - H0GA14048
     govtrack: 457073
+    wikipedia: John Cowan (Georgia politician)
+    wikidata: Q142081512
   name:
     first: John
     middle: A.
@@ -34670,6 +34833,7 @@
     official_full: John A. Cowan, Jr.
   bio:
     gender: M
+    birthday: '1975-04-09'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34679,13 +34843,20 @@
     party: Republican
 - id:
     bioguide: C001140
+    fec:
+    - H6GA13070
     govtrack: 457074
+    wikipedia: Jasmine Clark
+    wikidata: Q59209397
+    ballotpedia: Jasmine Clark
+    google_entity_id: kg:/g/11h1sd7d4h
   name:
     first: Jasmine
     last: Clark
     official_full: Jasmine Clark
   bio:
     gender: F
+    birthday: '1982-12-26'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34695,7 +34866,11 @@
     party: Democrat
 - id:
     bioguide: L000608
+    fec:
+    - H6GU01032
     govtrack: 457075
+    wikipedia: Alicia Limtiaco
+    wikidata: Q4726272
   name:
     first: Alicia
     middle: Garrido
@@ -34712,13 +34887,19 @@
     party: Democrat
 - id:
     bioguide: B001338
+    fec:
+    - H2IA02111
     govtrack: 457076
+    wikipedia: Christina Bohannan
+    wikidata: Q106588848
+    google_entity_id: kg:/g/113rqdbfc
   name:
     first: Christina
     last: Bohannan
     official_full: Christina Bohannan
   bio:
     gender: F
+    birthday: '1971-07-02'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34728,13 +34909,19 @@
     party: Democrat
 - id:
     bioguide: J000314
+    fec:
+    - H6IA02211
     govtrack: 457077
+    wikipedia: Lindsay James (politician)
+    wikidata: Q85776738
+    google_entity_id: kg:/g/11fy5gcptp
   name:
     first: Lindsay
     last: James
     official_full: Lindsay James
   bio:
     gender: F
+    birthday: '1980-10-10'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34744,13 +34931,20 @@
     party: Democrat
 - id:
     bioguide: T000497
+    fec:
+    - H6IA03268
     govtrack: 457078
+    wikipedia: Sarah Trone Garriott
+    wikidata: Q106762645
+    ballotpedia: Sarah Garriott
+    google_entity_id: kg:/g/11h_xbfsk3
   name:
     first: Sarah
     last: Trone Garriott
     official_full: Sarah Trone Garriott
   bio:
     gender: F
+    birthday: '1978-05-21'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34760,13 +34954,18 @@
     party: Democrat
 - id:
     bioguide: M001248
+    fec:
+    - H6IA04167
     govtrack: 457079
+    wikipedia: Chris McGowan
+    wikidata: Q142031540
   name:
     first: Chris
     last: McGowan
     official_full: Chris McGowan
   bio:
     gender: M
+    birthday: '1966-12-30'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34776,13 +34975,20 @@
     party: Republican
 - id:
     bioguide: B001331
+    fec:
+    - H6IL02355
     govtrack: 457080
+    wikipedia: Donna Miller
+    wikidata: Q101318343
+    ballotpedia: Donna Miller (Illinois)
+    google_entity_id: kg:/g/11gnpn48t1
   name:
     first: Donna
     last: Black Miller
     official_full: Donna Black Miller
   bio:
     gender: F
+    birthday: '1965-09-07'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34792,7 +34998,11 @@
     party: Democrat
 - id:
     bioguide: G000615
+    fec:
+    - H6IL04153
     govtrack: 457081
+    wikipedia: Patty García
+    wikidata: Q142018547
   name:
     first: Patty
     last: García
@@ -34808,7 +35018,13 @@
     party: Democrat
 - id:
     bioguide: F000486
+    fec:
+    - H6IL07354
     govtrack: 457082
+    wikipedia: La Shawn Ford
+    wikidata: Q6465272
+    votesmart: 18379
+    ballotpedia: La Shawn K. Ford
   name:
     first: La Shawn
     middle: K.
@@ -34816,6 +35032,7 @@
     official_full: La Shawn K. Ford
   bio:
     gender: M
+    birthday: '1972-02-28'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34825,13 +35042,20 @@
     party: Democrat
 - id:
     bioguide: B001339
+    fec:
+    - H6IL09228
     govtrack: 457083
+    wikipedia: Daniel Biss
+    wikidata: Q3013758
+    votesmart: 101726
+    ballotpedia: Daniel K. Biss
   name:
     first: Daniel
     last: Biss
     official_full: Daniel Biss
   bio:
     gender: M
+    birthday: '1977-08-27'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34841,13 +35065,20 @@
     party: Democrat
 - id:
     bioguide: F000487
+    fec:
+    - H6IN05307
     govtrack: 457084
+    wikipedia: J. D. Ford
+    wikidata: Q58755278
+    ballotpedia: J.D. Ford
+    google_entity_id: kg:/g/11gxhn2q5f
   name:
     first: J. D.
     last: Ford
     official_full: J. D. Ford
   bio:
     gender: M
+    birthday: '1982-11-06'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34857,13 +35088,18 @@
     party: Democrat
 - id:
     bioguide: G000609
+    fec:
+    - H6KY04171
     govtrack: 457085
+    wikipedia: Ed Gallrein
+    wikidata: Q136563388
   name:
     first: Ed
     last: Gallrein
     official_full: Ed Gallrein
   bio:
     gender: M
+    birthday: '1958-04-20'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34873,13 +35109,19 @@
     party: Republican
 - id:
     bioguide: D000636
+    fec:
+    - H6KY06184
     govtrack: 457086
+    wikipedia: Zach Dembo
+    wikidata: Q141808919
+    ballotpedia: Zach Dembo
   name:
     first: Zach
     last: Dembo
     official_full: Zach Dembo
   bio:
     gender: M
+    birthday: '1985-12-03'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34889,13 +35131,20 @@
     party: Democrat
 - id:
     bioguide: F000490
+    fec:
+    - H6LA05317
     govtrack: 457087
+    wikipedia: Gabe Firment
+    wikidata: Q113133384
+    ballotpedia: Gabe Firment
+    google_entity_id: kg:/g/11j7jjd4yj
   name:
     first: Gabe
     last: Firment
     official_full: Gabe Firment
   bio:
     gender: M
+    birthday: '1971-04-06'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34905,7 +35154,12 @@
     party: Republican
 - id:
     bioguide: M001255
+    fec:
+    - H6LA05234
+    - S6LA00540
     govtrack: 457088
+    wikipedia: Blake Miguez
+    wikidata: Q4924433
   name:
     first: Blake
     last: Miguez
@@ -34921,7 +35175,12 @@
     party: Republican
 - id:
     bioguide: K000407
+    fec:
+    - H8MA03072
     govtrack: 457089
+    wikipedia: Dan Koh
+    wikidata: Q115558843
+    google_entity_id: kg:/g/11l2gvlspz
   name:
     first: Dan
     middle: Arrigg
@@ -34938,13 +35197,19 @@
     party: Democrat
 - id:
     bioguide: B001340
+    fec:
+    - H6MD05321
     govtrack: 457090
+    wikipedia: Adrian Boafo
+    wikidata: Q115916258
+    google_entity_id: kg:/g/11ryh2g7sc
   name:
     first: Adrian
     last: Boafo
     official_full: Adrian Boafo
   bio:
     gender: M
+    birthday: '1994-05-10'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34954,7 +35219,12 @@
     party: Democrat
 - id:
     bioguide: L000612
+    fec:
+    - H6ME02148
     govtrack: 457091
+    wikipedia: Paul LePage
+    wikidata: Q881196
+    ballotpedia: Paul LePage
   name:
     first: Paul
     middle: R.
@@ -34962,6 +35232,7 @@
     official_full: Paul R. LePage
   bio:
     gender: M
+    birthday: '1948-10-09'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34971,13 +35242,18 @@
     party: Republican
 - id:
     bioguide: M001250
+    fec:
+    - H6MI04204
     govtrack: 457092
+    wikipedia: Sean McCann (politician)
+    wikidata: Q16213620
   name:
     first: Sean
     last: McCann
     official_full: Sean McCann
   bio:
     gender: M
+    birthday: '1971-09-21'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -34987,13 +35263,19 @@
     party: Democrat
 - id:
     bioguide: L000611
+    fec:
+    - H6MI07298
     govtrack: 457093
+    wikipedia: William Lawrence (Michigan politician)
+    wikidata: Q139856023
+    ballotpedia: William Lawrence (Michigan)
   name:
     first: William
     last: Lawrence
     official_full: William Lawrence
   bio:
     gender: M
+    birthday: '1990-08-23'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35003,13 +35285,18 @@
     party: Democrat
 - id:
     bioguide: H001107
+    fec:
+    - H6MI10276
     govtrack: 457094
+    wikipedia: Christina Hines
+    wikidata: Q142030289
   name:
     first: Christina
     last: Hines
     official_full: Christina Hines
   bio:
     gender: F
+    birthday: '1989-12-11'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35019,13 +35306,19 @@
     party: Democrat
 - id:
     bioguide: M001252
+    fec:
+    - H6MI11191
     govtrack: 457095
+    wikipedia: Jeremy Moss
+    wikidata: Q20630393
+    google_entity_id: kg:/g/11btxgtjv1
   name:
     first: Jeremy
     last: Moss
     official_full: Jeremy Moss
   bio:
     gender: M
+    birthday: '1986-06-23'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35035,13 +35328,20 @@
     party: Democrat
 - id:
     bioguide: M001249
+    fec:
+    - H6MI13254
     govtrack: 457096
+    wikipedia: Donavan McKinney
+    wikidata: Q123507667
+    votesmart: 170162
+    google_entity_id: kg:/g/11fyyxlljt
   name:
     first: Donavan
     last: McKinney
     official_full: Donavan McKinney
   bio:
     gender: M
+    birthday: '1992-06-16'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35051,13 +35351,18 @@
     party: Democrat
 - id:
     bioguide: J000318
+    fec:
+    - H6MN01190
     govtrack: 457097
+    wikipedia: Jake Johnson (Minnesota politician)
+    wikidata: Q142102660
   name:
     first: Jake
     last: Johnson
     official_full: Jake Johnson
   bio:
     gender: M
+    birthday: '1983-03-17'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35067,13 +35372,18 @@
     party: Democrat
 - id:
     bioguide: L000609
+    fec:
+    - H6MN02230
     govtrack: 457098
+    wikipedia: Matt Little
+    wikidata: Q16731557
   name:
     first: Matt
     last: Little
     official_full: Matt Little
   bio:
     gender: M
+    birthday: '1984-11-24'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35083,13 +35393,21 @@
     party: Democrat
 - id:
     bioguide: W000836
+    fec:
+    - H6MO02343
     govtrack: 457099
+    wikipedia: Fred Wellman
+    wikidata: Q131344046
+    votesmart: 239070
+    ballotpedia: Frederick Wellman
+    google_entity_id: kg:/g/11f0zb7zq2
   name:
     first: Fred
     last: Wellman
     official_full: Fred Wellman
   bio:
     gender: M
+    birthday: '1965-09-04'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35099,7 +35417,11 @@
     party: Democrat
 - id:
     bioguide: S001235
+    fec:
+    - H6MO06310
     govtrack: 457100
+    wikipedia: Chris Stigall
+    wikidata: Q5108165
   name:
     first: Chris
     last: Stigall
@@ -35115,13 +35437,18 @@
     party: Republican
 - id:
     bioguide: F000488
+    fec:
+    - H6MT01137
     govtrack: 457101
+    wikipedia: Sam Forstag
+    wikidata: Q139374662
   name:
     first: Sam
     last: Forstag
     official_full: Sam Forstag
   bio:
     gender: M
+    birthday: '1994-05-23'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35131,7 +35458,12 @@
     party: Democrat
 - id:
     bioguide: S001242
+    fec:
+    - H6NC03229
     govtrack: 457102
+    wikipedia: Raymond Smith Jr.
+    wikidata: Q58494746
+    google_entity_id: kg:/g/11c461frnb
   name:
     first: Raymond
     middle: E.
@@ -35140,6 +35472,7 @@
     official_full: Raymond E. Smith, Jr.
   bio:
     gender: M
+    birthday: '1961-10-15'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35149,13 +35482,18 @@
     party: Democrat
 - id:
     bioguide: H001110
+    fec:
+    - H4NC05294
     govtrack: 457103
+    wikipedia: Chuck Hubbard
+    wikidata: Q141995224
   name:
     first: Chuck
     last: Hubbard
     official_full: Chuck Hubbard
   bio:
     gender: M
+    birthday: '1962-06-12'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35165,13 +35503,18 @@
     party: Democrat
 - id:
     bioguide: J000313
+    fec:
+    - H6NC06164
     govtrack: 457104
+    wikipedia: Cyril Jefferson
+    wikidata: Q124332362
   name:
     first: Cyril
     last: Jefferson
     official_full: Cyril Jefferson
   bio:
     gender: M
+    birthday: '1992-04-09'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35181,7 +35524,18 @@
     party: Democrat
 - id:
     bioguide: O000178
+    fec:
+    - H6NC09218
+    - H4WV03088
+    - H8WV03048
+    - S0WV00249
+    - P00008763
     govtrack: 457105
+    wikipedia: Richard Ojeda
+    wikidata: Q30121703
+    votesmart: 147777
+    ballotpedia: Richard Ojeda
+    google_entity_id: kg:/g/11g8cxxy1p
   name:
     first: Richard
     last: Ojeda
@@ -35198,13 +35552,18 @@
     party: Democrat
 - id:
     bioguide: A000386
+    fec:
+    - H6NC11248
     govtrack: 457106
+    wikipedia: Jamie Ager
+    wikidata: Q141630587
   name:
     first: Jamie
     last: Ager
     official_full: Jamie Ager
   bio:
     gender: M
+    birthday: '1977-11-18'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35214,13 +35573,18 @@
     party: Democrat
 - id:
     bioguide: B001332
+    fec:
+    - H6NC13228
     govtrack: 457107
+    wikipedia: Paul Barringer (politician, born 1967)
+    wikidata: Q142102661
   name:
     first: Paul
     last: Barringer
     official_full: Paul Barringer
   bio:
     gender: M
+    birthday: '1967-07-07'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35230,13 +35594,18 @@
     party: Democrat
 - id:
     bioguide: W000833
+    fec:
+    - H6NC14069
     govtrack: 457108
+    wikipedia: LaKesha Womack
+    wikidata: Q142022893
   name:
     first: LaKesha
     last: Womack
     official_full: LaKesha Womack
   bio:
     gender: F
+    birthday: '1977-08-04'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35246,13 +35615,18 @@
     party: Democrat
 - id:
     bioguide: P000626
+    fec:
+    - H6NE02174
     govtrack: 457109
+    wikipedia: Denise Powell
+    wikidata: Q142025241
   name:
     first: Denise
     last: Powell
     official_full: Denise Powell
   bio:
     gender: F
+    birthday: '1978-05-31'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35262,13 +35636,18 @@
     party: Democrat
 - id:
     bioguide: S001239
+    fec:
+    - H6NH01321
     govtrack: 457110
+    wikipedia: Stefany Shaheen
+    wikidata: Q141419284
   name:
     first: Stefany
     last: Shaheen
     official_full: Stefany Shaheen
   bio:
     gender: F
+    birthday: '1974-09-01'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35278,13 +35657,18 @@
     party: Democrat
 - id:
     bioguide: M001253
+    fec:
+    - H6NJ02251
     govtrack: 457111
+    wikipedia: Zack Mullock
+    wikidata: Q131752057
   name:
     first: Zack
     last: Mullock
     official_full: Zack Mullock
   bio:
     gender: M
+    birthday: '1985-10-23'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35294,7 +35678,12 @@
     party: Democrat
 - id:
     bioguide: B001337
+    fec:
+    - H6NJ07201
     govtrack: 457112
+    wikipedia: Rebecca Bennett (politician)
+    wikidata: Q141373045
+    ballotpedia: Rebecca Bennett (New Jersey)
   name:
     first: Rebecca
     middle: A.
@@ -35302,6 +35691,7 @@
     official_full: Rebecca A. Bennett
   bio:
     gender: F
+    birthday: '1987-03-13'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35311,7 +35701,11 @@
     party: Democrat
 - id:
     bioguide: H001108
+    fec:
+    - H6NJ12417
     govtrack: 457113
+    wikipedia: Adam Hamawy
+    wikidata: Q138845735
   name:
     first: Adam
     last: Hamawy
@@ -35327,13 +35721,19 @@
     party: Democrat
 - id:
     bioguide: B001336
+    fec:
+    - H6NV02362
     govtrack: 457114
+    wikipedia: Teresa Benitez-Thompson
+    wikidata: Q16217188
+    votesmart: 121895
   name:
     first: Teresa
     last: Benitez-Thompson
     official_full: Teresa Benitez-Thompson
   bio:
     gender: F
+    birthday: '1978-07-25'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35343,13 +35743,21 @@
     party: Democrat
 - id:
     bioguide: V000141
+    fec:
+    - H6NY07214
     govtrack: 457115
+    wikipedia: Claire Valdez
+    wikidata: Q126911137
+    votesmart: 217339
+    ballotpedia: Claire Valdez
+    google_entity_id: kg:/g/11s7hw_w7f
   name:
     first: Claire
     last: Valdez
     official_full: Claire Valdez
   bio:
     gender: F
+    birthday: '1989-10-12'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35359,13 +35767,19 @@
     party: Democrat
 - id:
     bioguide: L000613
+    fec:
+    - H6NY10176
     govtrack: 457116
+    wikipedia: Brad Lander
+    wikidata: Q15109509
+    ballotpedia: Brad Lander
   name:
     first: Brad
     last: Lander
     official_full: Brad Lander
   bio:
     gender: M
+    birthday: '1969-07-08'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35375,13 +35789,20 @@
     party: Democrat
 - id:
     bioguide: L000610
+    fec:
+    - H6NY12172
     govtrack: 457117
+    wikipedia: Micah Lasher
+    wikidata: Q127978568
+    ballotpedia: Micah Lasher
+    google_entity_id: kg:/g/11vs889hr0
   name:
     first: Micah
     last: Lasher
     official_full: Micah Lasher
   bio:
     gender: M
+    birthday: '1981-12-18'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35391,13 +35812,21 @@
     party: Democrat
 - id:
     bioguide: A000385
+    fec:
+    - H6NY13279
     govtrack: 457118
+    wikipedia: Darializa Avila Chevalier
+    wikidata: Q140033138
+    votesmart: 239788
+    ballotpedia: Darializa Avila Chevalier
+    google_entity_id: kg:/g/11mrfxtr3v
   name:
     first: Darializa
     last: Avila Chevalier
     official_full: Darializa Avila Chevalier
   bio:
     gender: F
+    birthday: '1993-12-03'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35407,7 +35836,11 @@
     party: Democrat
 - id:
     bioguide: C001142
+    fec:
+    - H6NY17171
     govtrack: 457119
+    wikipedia: Cait Conley
+    wikidata: Q141205753
   name:
     first: Cait
     last: Conley
@@ -35423,7 +35856,11 @@
     party: Democrat
 - id:
     bioguide: C001139
+    fec:
+    - H6NY21157
     govtrack: 457120
+    wikipedia: Anthony Constantino (politician)
+    wikidata: Q142081242
   name:
     first: Anthony
     middle: Thomas
@@ -35431,6 +35868,7 @@
     official_full: Anthony Thomas Constantino
   bio:
     gender: M
+    birthday: '1982-10-30'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35440,7 +35878,11 @@
     party: Republican
 - id:
     bioguide: P000623
+    fec:
+    - H6OH07168
     govtrack: 457121
+    wikipedia: Brian Poindexter
+    wikidata: Q141995237
   name:
     first: Brian
     last: Poindexter
@@ -35456,13 +35898,19 @@
     party: Democrat
 - id:
     bioguide: K000408
+    fec:
+    - H6OH10121
     govtrack: 457122
+    wikipedia: Kristina Knickerbocker
+    wikidata: Q142027531
+    ballotpedia: Kristina Knickerbocker
   name:
     first: Kristina
     last: Knickerbocker
     official_full: Kristina Knickerbocker
   bio:
     gender: F
+    birthday: '1991-01-16'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35472,7 +35920,11 @@
     party: Democrat
 - id:
     bioguide: L000617
+    fec:
+    - H6OH15112
     govtrack: 457123
+    wikipedia: Don Leonard (politician)
+    wikidata: Q142102553
   name:
     first: Don
     middle: R.
@@ -35480,6 +35932,7 @@
     official_full: Don R. Leonard
   bio:
     gender: M
+    birthday: '1978-09-03'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35489,13 +35942,18 @@
     party: Democrat
 - id:
     bioguide: H001105
+    fec:
+    - H6PA01181
     govtrack: 457124
+    wikipedia: Bob Harvie (politician)
+    wikidata: Q142021417
   name:
     first: Bob
     last: Harvie
     official_full: Bob Harvie
   bio:
     gender: M
+    birthday: '1971-09-07'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35505,7 +35963,12 @@
     party: Democrat
 - id:
     bioguide: R000625
+    fec:
+    - H6PA03203
     govtrack: 457125
+    wikipedia: Chris Rabb
+    wikidata: Q51754940
+    google_entity_id: kg:/g/11f5d68d6_
   name:
     first: Christopher
     middle: M.
@@ -35513,6 +35976,7 @@
     official_full: Christopher M. Rabb
   bio:
     gender: M
+    birthday: '1970-02-21'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35522,7 +35986,12 @@
     party: Democrat
 - id:
     bioguide: B001335
+    fec:
+    - H6PA07188
     govtrack: 457126
+    wikipedia: Bob Brooks (Pennsylvania politician)
+    wikidata: Q139676532
+    ballotpedia: Bob Brooks (Pennsylvania)
   name:
     first: Robert
     middle: R.
@@ -35539,7 +36008,12 @@
     party: Democrat
 - id:
     bioguide: C001144
+    fec:
+    - H6PA08293
     govtrack: 457127
+    wikipedia: Paige Cognetti
+    wikidata: Q107057623
+    google_entity_id: kg:/g/11h890pdlz
   name:
     first: Paige
     middle: G.
@@ -35547,6 +36021,7 @@
     official_full: Paige G. Cognetti
   bio:
     gender: F
+    birthday: '1980-08-27'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35556,13 +36031,18 @@
     party: Democrat
 - id:
     bioguide: S001237
+    fec:
+    - H4PA10104
     govtrack: 457128
+    wikipedia: Janelle Stelson
+    wikidata: Q136368691
   name:
     first: Janelle
     last: Stelson
     official_full: Janelle Stelson
   bio:
     gender: F
+    birthday: '1960-05-27'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35572,7 +36052,13 @@
     party: Democrat
 - id:
     bioguide: L000614
+    fec:
+    - H6SC01359
     govtrack: 457129
+    wikipedia: Nancy Lacore
+    wikidata: Q61953884
+    ballotpedia: Nancy Lacore
+    google_entity_id: kg:/g/11h07z0z6g
   name:
     first: Nancy
     last: Lacore
@@ -35588,13 +36074,19 @@
     party: Democrat
 - id:
     bioguide: C001143
+    fec:
+    - H6SC05202
     govtrack: 457130
+    wikipedia: Wes Climer
+    wikidata: Q96361629
+    google_entity_id: kg:/g/11j6wnsvqj
   name:
     first: Wes
     last: Climer
     official_full: Wes Climer
   bio:
     gender: M
+    birthday: '1982-09-26'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35604,7 +36096,13 @@
     party: Republican
 - id:
     bioguide: J000316
+    fec:
+    - H6SD01109
     govtrack: 457131
+    wikipedia: Marty Jackley
+    wikidata: Q16730101
+    votesmart: 116317
+    ballotpedia: Marty J. Jackley
   name:
     first: Marty
     middle: J.
@@ -35612,6 +36110,7 @@
     official_full: Marty J. Jackley
   bio:
     gender: M
+    birthday: '1970-10-13'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35621,13 +36120,19 @@
     party: Republican
 - id:
     bioguide: B001333
+    fec:
+    - H4TN04270
     govtrack: 457132
+    wikipedia: Victoria Broderick
+    wikidata: Q141992951
+    votesmart: 216526
   name:
     first: Victoria
     last: Broderick
     official_full: Victoria Broderick
   bio:
     gender: F
+    birthday: '1992-05-12'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35637,13 +36142,20 @@
     party: Democrat
 - id:
     bioguide: H001106
+    fec:
+    - H6TN05405
     govtrack: 457133
+    wikipedia: Charlie Hatcher
+    wikidata: Q140928033
+    votesmart: 237874
+    ballotpedia: Charlie Hatcher
   name:
     first: Charlie
     last: Hatcher
     official_full: Charlie Hatcher
   bio:
     gender: M
+    birthday: '1958-06-15'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35653,13 +36165,21 @@
     party: Republican
 - id:
     bioguide: G000610
+    fec:
+    - H6TN06213
     govtrack: 457134
+    wikipedia: Johnny Garrett (politician)
+    wikidata: Q97703884
+    votesmart: 182452
+    ballotpedia: Johnny Garrett
+    google_entity_id: kg:/g/11c73vs_ky
   name:
     first: Johnny
     last: Garrett
     official_full: Johnny Garrett
   bio:
     gender: M
+    birthday: '1978-08-08'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35669,13 +36189,19 @@
     party: Republican
 - id:
     bioguide: T000495
+    fec:
+    - H6TN09464
+    - H2TN07087
     govtrack: 457135
+    wikipedia: Brent Taylor (Tennessee politician)
+    wikidata: Q125635365
   name:
     first: Brent
     last: Taylor
     official_full: Brent Taylor
   bio:
     gender: M
+    birthday: '1968-08-09'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35685,13 +36211,19 @@
     party: Republican
 - id:
     bioguide: T000494
+    fec:
+    - H6TX08175
     govtrack: 457136
+    wikipedia: Steve Toth
+    wikidata: Q16193904
+    ballotpedia: Steve Toth
   name:
     first: Steve
     last: Toth
     official_full: Steve Toth
   bio:
     gender: M
+    birthday: '1960-11-29'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35701,7 +36233,11 @@
     party: Republican
 - id:
     bioguide: S001241
+    fec:
+    - H6TX08209
     govtrack: 457137
+    wikipedia: Jessica Steinmann
+    wikidata: Q142032318
   name:
     first: Jessica
     last: Steinmann
@@ -35717,7 +36253,11 @@
     party: Republican
 - id:
     bioguide: G000618
+    fec:
+    - H6TX09231
     govtrack: 457138
+    wikipedia: Leticia Gutierrez
+    wikidata: Q141995218
   name:
     first: Leticia
     last: Gutierrez
@@ -35733,7 +36273,12 @@
     party: Democrat
 - id:
     bioguide: G000613
+    fec:
+    - H6TX10221
     govtrack: 457139
+    wikipedia: Chris Gober
+    wikidata: Q142032305
+    votesmart: 231532
   name:
     first: Chris
     last: Gober
@@ -35749,13 +36294,18 @@
     party: Republican
 - id:
     bioguide: P000627
+    fec:
+    - H6TX15246
     govtrack: 457140
+    wikipedia: Bobby Pulido
+    wikidata: Q3297865
   name:
     first: Bobby
     last: Pulido
     official_full: Bobby Pulido
   bio:
     gender: M
+    birthday: '1973-04-25'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35765,13 +36315,18 @@
     party: Democrat
 - id:
     bioguide: S001240
+    fec:
+    - H6TX19206
     govtrack: 457141
+    wikipedia: Tom Sell
+    wikidata: Q142033350
   name:
     first: Tom
     last: Sell
     official_full: Tom Sell
   bio:
     gender: M
+    birthday: '1973-01-05'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35781,13 +36336,18 @@
     party: Republican
 - id:
     bioguide: T000492
+    fec:
+    - H6TX21301
     govtrack: 457142
+    wikipedia: Mark Teixeira
+    wikidata: Q928196
   name:
     first: Mark
     last: Teixeira
     official_full: Mark Teixeira
   bio:
     gender: M
+    birthday: '1980-04-11'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35797,7 +36357,11 @@
     party: Republican
 - id:
     bioguide: N000195
+    fec:
+    - H6TX22283
     govtrack: 457143
+    wikipedia: Trever Nehls
+    wikidata: Q142033391
   name:
     first: Trever
     middle: J.
@@ -35805,6 +36369,7 @@
     official_full: Trever J. Nehls
   bio:
     gender: M
+    birthday: '1968-04-07'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35814,7 +36379,11 @@
     party: Republican
 - id:
     bioguide: P000625
+    fec:
+    - H6TX23273
     govtrack: 457144
+    wikipedia: Katy Padilla Stout
+    wikidata: Q139057244
   name:
     first: Katy
     last: Padilla Stout
@@ -35830,7 +36399,11 @@
     party: Democrat
 - id:
     bioguide: H001109
+    fec:
+    - H6TX30245
     govtrack: 457145
+    wikipedia: Frederick Haynes III
+    wikidata: Q138029769
   name:
     first: Frederick
     middle: Douglas
@@ -35839,6 +36412,7 @@
     official_full: Frederick Douglas Haynes III
   bio:
     gender: M
+    birthday: '1960-11-10'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35848,7 +36422,13 @@
     party: Democrat
 - id:
     bioguide: Y000068
+    fec:
+    - H6TX32225
     govtrack: 457146
+    wikipedia: Jace Yarbrough
+    wikidata: Q142025246
+    ballotpedia: Jace Yarbrough
+    google_entity_id: kg:/g/11vm7wjddh
   name:
     first: Jace
     last: Yarbrough
@@ -35864,7 +36444,11 @@
     party: Republican
 - id:
     bioguide: G000619
+    fec:
+    - H6TX35095
     govtrack: 457147
+    wikipedia: Johnny Garcia (politician)
+    wikidata: Q142089244
   name:
     first: Johnny
     middle: C.
@@ -35881,7 +36465,11 @@
     party: Democrat
 - id:
     bioguide: B001329
+    fec:
+    - H6TX02244
     govtrack: 457148
+    wikipedia: Jon Bonck
+    wikidata: Q141990139
   name:
     first: Jon
     last: Bonck
@@ -35897,7 +36485,13 @@
     party: Republican
 - id:
     bioguide: T000496
+    fec:
+    - H6VA01299
     govtrack: 457149
+    wikipedia: Shannon Taylor (politician)
+    wikidata: Q105274511
+    ballotpedia: Shannon Taylor (Virginia)
+    google_entity_id: kg:/g/11qwsbwc77
   name:
     first: Shannon
     middle: L.
@@ -35905,6 +36499,7 @@
     official_full: Shannon L. Taylor
   bio:
     gender: F
+    birthday: '1967-11-17'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35914,7 +36509,12 @@
     party: Democrat
 - id:
     bioguide: S001236
+    fec:
+    - H6VI01065
     govtrack: 457150
+    wikipedia: Janelle Sarauw
+    wikidata: Q112963220
+    google_entity_id: kg:/g/11t63y6gwc
   name:
     first: Janelle
     middle: K.
@@ -35922,6 +36522,7 @@
     official_full: Janelle K. Sarauw
   bio:
     gender: F
+    birthday: '1985-09-27'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35931,13 +36532,18 @@
     party: Democrat
 - id:
     bioguide: M001251
+    fec:
+    - H6WA04216
     govtrack: 457151
+    wikipedia: Amanda McKinney
+    wikidata: Q138655968
   name:
     first: Amanda
     last: McKinney
     official_full: Amanda McKinney
   bio:
     gender: F
+    birthday: '1978-03-26'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35947,13 +36553,19 @@
     party: Republican
 - id:
     bioguide: B001330
+    fec:
+    - H6WI01283
     govtrack: 457152
+    wikipedia: Mitchell Berman (politician)
+    wikidata: Q142030177
+    ballotpedia: Mitchell Berman
   name:
     first: Mitchell
     last: Berman
     official_full: Mitchell Berman
   bio:
     gender: M
+    birthday: '1986-02-07'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35963,7 +36575,12 @@
     party: Democrat
 - id:
     bioguide: C001141
+    fec:
+    - H4WI03169
+    - H2WI03130
     govtrack: 457153
+    wikipedia: Rebecca Cooke
+    wikidata: Q139997274
   name:
     first: Rebecca
     middle: J.
@@ -35971,6 +36588,7 @@
     official_full: Rebecca J. Cooke
   bio:
     gender: F
+    birthday: '1987-12-21'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -35980,7 +36598,12 @@
     party: Democrat
 - id:
     bioguide: A000384
+    fec:
+    - H6WI07223
     govtrack: 457154
+    wikipedia: Michael Alfonso (politician)
+    wikidata: Q138798000
+    ballotpedia: Michael Alfonso
   name:
     first: Michael
     last: Alfonso
@@ -35996,13 +36619,19 @@
     party: Republican
 - id:
     bioguide: G000616
+    fec:
+    - H6WY00217
     govtrack: 457155
+    wikipedia: Chuck Gray (Wyoming politician)
+    wikidata: Q28132603
+    google_entity_id: kg:/g/11c2q4gywk
   name:
     first: Chuck
     last: Gray
     official_full: Chuck Gray
   bio:
     gender: M
+    birthday: '1990-02-03'
   terms:
   - type: rep
     start: '2027-01-03'
@@ -36015,6 +36644,11 @@
     fec:
     - S6IA00298
     govtrack: 457156
+    wikipedia: Josh Turek
+    wikidata: Q108470940
+    votesmart: 203942
+    ballotpedia: Josh Turek
+    google_entity_id: kg:/g/11hdt4_x7y
   name:
     first: Josh
     last: Turek
@@ -36035,6 +36669,11 @@
     fec:
     - S6IL00458
     govtrack: 457157
+    wikipedia: Juliana Stratton
+    wikidata: Q27787878
+    votesmart: 166444
+    ballotpedia: Juliana Stratton
+    google_entity_id: kg:/g/11c292ky_p
   name:
     first: Juliana
     last: Stratton
@@ -36055,6 +36694,10 @@
     fec:
     - S6KS00312
     govtrack: 457158
+    wikipedia: Adam Hamilton
+    wikidata: Q4679181
+    votesmart: 244144
+    ballotpedia: Adam Hamilton (Kansas)
   name:
     first: Adam
     last: Hamilton
@@ -36074,7 +36717,12 @@
     bioguide: ''
     fec:
     - S6ME00464
+    - H4ME02218
     govtrack: 457159
+    wikipedia: Troy Jackson
+    wikidata: Q7846807
+    votesmart: 36809
+    ballotpedia: Troy Dale Jackson
   name:
     first: Troy
     last: Jackson
@@ -36095,6 +36743,11 @@
     fec:
     - S6MI00418
     govtrack: 457160
+    wikipedia: Abdul El-Sayed
+    wikidata: Q25752879
+    votesmart: 182345
+    ballotpedia: Abdul El-Sayed
+    google_entity_id: kg:/g/11c0q_hl_8
   name:
     first: Abdul
     last: El-Sayed
@@ -36115,6 +36768,11 @@
     fec:
     - S6MN00440
     govtrack: 457161
+    wikipedia: Peggy Flanagan
+    wikidata: Q21662866
+    votesmart: 160322
+    ballotpedia: Peggy Flanagan
+    google_entity_id: kg:/g/11bwn4snsq
   name:
     first: Peggy
     last: Flanagan
@@ -36135,6 +36793,9 @@
     fec:
     - S6MS00133
     govtrack: 457162
+    wikipedia: Scott Colom
+    wikidata: Q115492489
+    google_entity_id: kg:/g/11jyf8wkgl
   name:
     first: Scott
     last: Colom
@@ -36155,6 +36816,10 @@
     fec:
     - S6NC00407
     govtrack: 457163
+    wikipedia: Roy Cooper
+    wikidata: Q7372694
+    votesmart: 5900
+    ballotpedia: Roy Cooper
   name:
     first: Roy
     last: Cooper
@@ -36174,7 +36839,13 @@
     bioguide: ''
     fec:
     - S6SC04239
+    - H2SC01127
     govtrack: 457164
+    wikipedia: Annie Andrews
+    wikidata: Q90094834
+    votesmart: 205516
+    ballotpedia: Annie Andrews
+    google_entity_id: kg:/g/11rj4n984p
   name:
     first: Annie
     last: Andrews
@@ -36195,6 +36866,11 @@
     fec:
     - S6TX00479
     govtrack: 457165
+    wikipedia: James Talarico
+    wikidata: Q100742942
+    votesmart: 177454
+    ballotpedia: James Talarico
+    google_entity_id: kg:/g/11f0rj_mb_
   name:
     first: James
     last: Talarico
@@ -36215,6 +36891,9 @@
     fec:
     - S6MT00295
     govtrack: 457166
+    wikipedia: Kurt Alme
+    wikidata: Q40342099
+    google_entity_id: kg:/g/11gbldt35h
   name:
     first: Kurt
     last: Alme
